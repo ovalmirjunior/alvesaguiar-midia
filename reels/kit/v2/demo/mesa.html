@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<!-- Kit v2 demo Reel, 21.0 s: a test page, never published. One desk, no cut: the phone and the price sheet in lane 1, the laptop behind the notepad, pen and envelope in lanes 2 and 3 (v1 world homes),
+     props on the wood beside the pad. The camera is keyed shot A (phone), two dollies of 1.3 s (to the laptop, to the note), one creep, three focus keys (real depth of field), a warm kicker and the window gobo.
+     Words reuse the v1 demo cues and make no new legal claim; the law text on the laptop is verbatim from reelPR2 script.md section 5 item 1 (Lei 8.078/1990, CDC, art. 37 caput and § 1º).
+     Frame at time t depends only on t: window.setT(t). Cues: ?cues= or cues_mesa.json beside this page. window.READY turns true after fonts, cues and textures loaded.
+     Quality switches in the URL: ?ss=1|2|3, ?ms=0|2|4, ?notext=1 (text-off), ?dof=0 (no depth of field), and the material overrides matc, mats, mate, wear, stc, woodc, woode, alum, alur, lapE.
+     The display rule of v2: a display lights only after its dolly ends (laptop on at 10.35 after the dolly of 9.0 to 10.3) and goes off before the next dolly starts. -->
+<script type="importmap">{"imports":{"three":"/kit/vendor/three-0.169.0/build/three.module.js","three/addons/":"/kit/vendor/three-0.169.0/examples/jsm/","kit/":"/kit/v2/"}}</script>
+<link rel="stylesheet" href="/kit/v2/kit.css">
+</head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+import { createStage } from 'kit/core/stage.js';
+import { createOverlays } from 'kit/core/overlays.js';
+import { installKit } from 'kit/core/cover.js';
+import { sm } from 'kit/core/timing.js';
+import { createPhone } from 'kit/parts/phone.js';
+import { createPriceHistory } from 'kit/parts/papers.js';
+import { createLaptop } from 'kit/parts/laptop.js';
+import { createNotepad } from 'kit/parts/notepad.js';
+import { createEnvelope } from 'kit/parts/envelope.js';
+import { makeProps } from 'kit/parts/props.js';
+
+const stage = await createStage({ pad: { color: '#262830', specular: .3 }, wood: { repeat: 9 }, lens: 28, keyGain: .60, keyAngle: .36 });
+const overlays = createOverlays(stage, {});
+overlays.endCard({ label: 'Direito do consumidor', headline: ['Mande para', 'quem vai', 'comprar.'], em: 'comprar.' });
+const fx = stage.cues.fx;
+
+// ---------- components (ramps: ambar for d0, d1, d4, d5 and the phone; tijolo for d2, d3 and what they show)
+const phone = createPhone(stage, { ramp: 'ambar' });
+const price = createPriceHistory(stage, { ramp: 'tijolo' });
+const laptop = createLaptop(stage, { ramp: 'tijolo' });
+const pad = createNotepad(stage, { lines: ['Print', 'Procon'] });   // the pen rests beside the pad; the envelope waits under the pad
+const env = createEnvelope(stage, { label: 'PROCON' });
+
+// ---------- props on the wood beside the pad (wordless), the warm kicker and the window gobo
+{ const P = makeProps(stage), WOOD = -.02, put = (g, x, y, z, yaw = 0) => { g.position.set(x, y, z); g.rotation.y = yaw; stage.scene.add(g); return g };
+  put(P.books(), 14.5, WOOD, -10, .18); put(P.lamp(), 15.5, WOOD, -3, 0); put(P.cup(), 14.5, WOOD, 1.5, .4); put(P.smallGift(), -6.5, WOOD, 2.5, .3);
+  stage.lights.addSpot({ pos: [-1.0, 5, 2.5], target: [-.3, 0, -.6], color: '#FFD2A0', intensity: 1.2, angle: .5, penumbra: .9 }); stage.lights.gobo(5); }
+
+// ---------- camera: one desk, no cut. Shot A on the phone lane, a dolly of 1.3 s to the laptop (9.0 to 10.3), a dolly of 1.3 s to the note (14.0 to 15.3), a slow creep on the first hold.
+const A = stage.shot(-.2, -.5, 12, 46), B = stage.shot(5.6, -4.6, 16, 40), C = stage.shot(5.5, -.4, 11, 40);
+stage.camKey(0, A, { cut: true }); stage.camKey(10.3, B, { tr: 1.3 }); stage.camKey(15.3, C, { tr: 1.3 });
+stage.creep(2.0, 8.0, { dR: -1.2, dyaw: 2 });
+stage.focusKey(0, [-.5, .2, -.5], { tr: 0 }); stage.focusKey(10.3, [5.6, .4, -3.2], { tr: 1.3 }); stage.focusKey(15.3, [5.4, .1, -.1], { tr: 1.3 });
+
+// ---------- beats; word cues come from cues_mesa.json
+const T_U1 = fx('d1', 'under1'), T_U2 = fx('d1', 'under2'), T_OPEN = fx('d2', 'open'), T_LINE = fx('d2', 'line');
+const T_M1 = fx('d3', 'mark1'), T_M2 = fx('d3', 'mark2'), T_SCROLL = fx('d3', 'scroll'), T_M3 = fx('d3', 'mark3'), T_M4 = fx('d3', 'mark4');
+const T_W1 = fx('d4', 'write1'), T_W2 = fx('d4', 'write2');
+const PHONE_EV = [{ on: .58, d: .22 }, { off: 8.80, d: .20 }];   // the phone display sleeps before dolly 1 (a display lights only after its dolly ends)
+const LAPTOP_EV = [{ on: 10.35, d: .20 }, { off: 13.70, d: .20 }];   // on after dolly 1 ends (10.3), off before dolly 2 starts (14.0)
+function pose(t) {
+  phone.power(t, PHONE_EV);
+  { const k1 = Math.round(sm((t - T_U1 + .05) / .35) * 30) / 30, k2 = Math.round(sm((t - T_U2 + .05) / .35) * 30) / 30; phone.screen.upd(k1 + '|' + k2, { u1: k1, u2: k2 }) }
+  price.slideIn(t, 1.20, { under: phone, d: .70 }); price.peek(t, 2.96); price.open(t, T_OPEN); price.drawLine(t, T_LINE);
+  laptop.lid(t, 9.60, { from: 0, to: 135, d: .70 }); laptop.lid(t, 13.90, { from: 135, to: 0, d: .55 }); laptop.power(t, LAPTOP_EV);
+  laptop.mark(t, Math.max(T_M1, 10.55), 'h1', .35); laptop.mark(t, Math.max(T_M2, 11.0), 'h2', .5); laptop.scroll(t, T_SCROLL, { from: 0, to: 1, d: .55 }); laptop.mark(t, T_M3, 'h3', .5); laptop.mark(t, T_M4, 'h4', .35);
+  pad.write(t, 0, T_W1, .50); pad.write(t, 1, T_W2, .55); pad.pen(t, { lift: [14.60, .42], rest: [16.35, .50] });
+  env.slide(t, 16.00); env.flap(t, 16.70);
+}
+installKit(stage);
+window.DUR = stage.cues.DUR; window.setT = t => stage.frame(t, pose); window.INFO = stage.info();
+window.setT(0); window.READY = true;
+</script></body></html>

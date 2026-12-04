@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<!-- One component alone on the stage: ?c=none|phone|laptop|notepad|tablet|price|envelope|props|slip|travel (none: the three stations and the two travels).
+     Each parts module exports selfTest(stage), a timeline {dur, frame(t), times}. c=props: every prop on wood and pad, one dolly. c=slip: a leaning and a flat slip with wordless bars.
+     c=travel: the D2 desk (pad, closed laptop, notepad, a few props; no words), shots A, B and C, lens 28, two dollies of 1.3 s, one creep, three focus keys, 8 s (two dollies are 43% of 6 s, over the 35% dolly_share limit of kit_zones2).
+     Test page, never published. The scene contract is the one of the Reel pages: window.setT(t), window.DUR, window.TEXTRECTS(), window.READY, and v2: window.CAMSTATE(), window.DOFINFO. -->
+<script type="importmap">{"imports":{"three":"/kit/vendor/three-0.169.0/build/three.module.js","three/addons/":"/kit/vendor/three-0.169.0/examples/jsm/","kit/":"/kit/v2/"}}</script>
+<link rel="stylesheet" href="/kit/v2/kit.css">
+</head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+import { createStage } from 'kit/core/stage.js';
+import { createOverlays } from 'kit/core/overlays.js';
+import { installKit } from 'kit/core/cover.js';
+const c = new URLSearchParams(location.search).get('c') || 'none';
+let stage, st;
+if (c === 'travel') {
+  stage = await createStage({ cues: { segments: [], end_t: 8, dur: 8 }, mat: { x0: 2.0, x1: 15.2, z0: -5.6, z1: 3.6 }, pad: { color: '#262830', specular: .3 }, wood: { repeat: 9 }, lens: 28, keyGain: .60, keyAngle: .36 });
+  const { createLaptop } = await import('kit/parts/laptop.js'), { createNotepad } = await import('kit/parts/notepad.js'), { makeProps } = await import('kit/parts/props.js');
+  const WOOD = -.02, P = makeProps(stage), put = (g, x, y, z, yaw = 0) => { g.position.set(x, y, z); g.rotation.y = yaw; stage.scene.add(g); return g };
+  put(P.giftBox(), .10, WOOD, -1.00, .15); put(P.cardMachine(), 1.25, WOOD, .10, -.35); put(P.spool(), -.80, WOOD, 2.50, .3);
+  put(P.books(), 5.20, WOOD, -7.40, .18); put(P.lamp(), 11.90, 0, -4.60, 0); put(P.cup(), 11.30, 0, 2.75, .4);
+  stage.lights.addSpot({ pos: [1.0, 5, 3.5], target: [.1, 0, -.3], color: '#FFD2A0', intensity: 1.5, angle: .5, penumbra: .9 });
+  stage.lights.gobo(5);
+  createLaptop(stage, { x: 8.60, front: .40, ramp: 'verde' });
+  const pad = createNotepad(stage, { home: { x: 13.30, z: 1.20 }, penRest: { x: 12.10, z: 1.30, yaw: .06 }, lines: ['', ''] });   // blank lines: no word on the pad
+  const A = stage.shot(0, -1.5, 12, 48), B = stage.shot(8.6, -4.8, 26, 38), C = stage.shot(13.4, 1.3, 12, 36);
+  stage.camKey(0, A, { cut: true }); stage.camKey(2.5, B, { tr: 1.3 }); stage.camKey(4.8, C, { tr: 1.3 });   // dollies 1.2 to 2.5 and 3.5 to 4.8
+  stage.creep(0, 1.2, { dR: -1, dyaw: 2 });                                                                // a slow push and turn while shot A holds; it fades over the first dolly
+  stage.focusKey(0, [.1, .9, -1.0], { tr: 0 }); stage.focusKey(2.5, [8.6, .4, -1.8], { tr: 1.3 }); stage.focusKey(4.8, [13.3, .1, 1.3], { tr: 1.3 });
+  st = { dur: 8, frame: t => { pad.write(t, 0, 20, .5); pad.write(t, 1, 21, .5); pad.pen(t, { lift: [19, .42], rest: [30, .5] }) }, times: [0, .8, 1.5, 2.0, 2.5, 3.2, 4.0, 4.8, 5.5, 6.4, 7.5] };   // the pen stays at rest
+} else {
+  stage = await createStage({ cuesUrl: '/kit/v2/demo/cues_mesa.json' });
+  createOverlays(stage, {});
+  if (c === 'none') {
+    // empty stage, 6 s: desk to phone in 0.7 s, travel 1 (phone to laptop) from 1.5 s, travel 2 (laptop to note) from 4.0 s
+    stage.camKey(0, 'desk', { cut: true }); stage.camKey(.7, 'phone', { tr: .7, ease: 'eo' });
+    stage.camTravel({ from: 'current', to: 'laptop', t0: 1.5, d: .75, craneT0: 1.76, craneD: .49, panEase: 'eo' });
+    stage.camTravel({ from: 'current', to: 'note', t0: 4.0, d: .75 });
+    st = { dur: 6, frame: () => {}, times: [0, 1, 1.9, 2.5, 3.5, 4.4, 5.5] };
+  } else {
+    const mod = { phone: 'phone', laptop: 'laptop', notepad: 'notepad', tablet: 'tablet', price: 'papers', envelope: 'envelope', props: 'props', slip: 'slip' }[c];
+    if (!mod) throw new Error('unknown component ' + c);
+    st = (await import('kit/parts/' + mod + '.js')).selfTest(stage, c);
+  }
+}
+installKit(stage);
+window.DUR = st.dur; window.TIMES = st.times; window.setT = t => stage.frame(t, st.frame); window.INFO = stage.info();
+window.setT(0); window.READY = true;
+</script></body></html>

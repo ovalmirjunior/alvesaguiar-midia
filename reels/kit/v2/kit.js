@@ -1,0 +1,27 @@
+// Entry of kit v2: re-exports every module. A Reel page imports from 'kit/kit.js' (the import map maps kit/ to /kit/v2/).
+export * from './core/palette.js';
+export * from './core/rng.js';
+export * from './core/timing.js';
+export * from './core/text.js';
+export * from './core/stage.js';
+export * from './core/shadow.js';
+export * from './core/overlays.js';
+export * from './core/cover.js';
+export { createPhone } from './parts/phone.js';
+export { storePage, drawTV } from './parts/screens.js';
+export { createPriceHistory, createPrint } from './parts/papers.js';
+export { createEnvelope } from './parts/envelope.js';
+export { createLaptop, DEMO_DOC } from './parts/laptop.js';
+export { createNotepad } from './parts/notepad.js';
+export { createTablet } from './parts/tablet.js';
+export * as phonePart from './parts/phone.js';
+export * as papersPart from './parts/papers.js';
+export * as envelopePart from './parts/envelope.js';
+export * as laptopPart from './parts/laptop.js';
+export * as notepadPart from './parts/notepad.js';
+export * as tabletPart from './parts/tablet.js';
+export { createPlate } from './core/plate.js';
+export { makeProps } from './parts/props.js';
+export { createSlip, sawShape } from './parts/slip.js';
+export * as propsPart from './parts/props.js';
+export * as slipPart from './parts/slip.js';
