@@ -1,0 +1,47 @@
+{
+  "note": "Pieces of the living room (shot.json room.pieces). pos = [x, y, z] of the base of the piece; a loaded model is re-centred on pos. Models: Quaternius Furniture Pack March 2019 (CC0), OBJ, no MTL: each usemtl name is recoloured below. Primitives (window, picture, floor_lamp, plant_pot, rug) are built in code from the shot.json notes.",
+  "pieces": [
+    {"kind": "rug", "file": null, "pos": [0.0, 0.0, -1.2], "rot_deg": 0, "scale": null, "recolor": null, "fallback_box": [2.8, 0.02, 1.8], "color": "#1F3F6E"},
+
+    {"kind": "sofa", "file": "assets/quaternius-furniture/OBJ/Sofa.obj", "pos": [0.0, 0.0, -2.843], "rot_deg": 0, "scale": 0.4,
+     "recolor": {"Sofa": "#5B6472", "Legs": "#5C3A0E"}, "fallback_box": [1.7, 0.6, 0.71], "color": "#5B6472",
+     "extras": [
+       {"shape": "box", "size": [0.36, 0.30, 0.10], "pos": [-0.50, 0.40, -0.17], "rot_deg": [-12, 8, 0], "color": "#F2C14E"},
+       {"shape": "box", "size": [0.36, 0.30, 0.10], "pos": [0.50, 0.40, -0.17], "rot_deg": [-12, -8, 0], "color": "#F2F4F7"}
+     ]},
+
+    {"kind": "window", "file": null, "pos": [0.0, 1.75, -3.17], "rot_deg": 0, "scale": null, "recolor": null, "fallback_box": [1.1, 1.5, 0.06], "color": "#1F3F6E",
+     "extras": [ {"shape": "plane", "size": [0.9, 1.3], "pos": [0, 0.75, 0.032], "color": "#F2F4F7", "unlit": true} ]},
+
+    {"kind": "picture", "file": null, "pos": [-1.15, 2.125, -3.17], "rot_deg": 0, "scale": null, "recolor": null, "fallback_box": [0.5, 0.65, 0.06], "color": "#0F1722",
+     "extras": [
+       {"shape": "box", "size": [0.19, 0.45, 0.01], "pos": [-0.1, 0.325, 0.034], "color": "#1E7A46"},
+       {"shape": "box", "size": [0.19, 0.45, 0.01], "pos": [0.1, 0.325, 0.034], "color": "#F2C14E"}
+     ]},
+
+    {"kind": "floor_lamp", "file": null, "pos": [1.5, 0.0, -2.98], "rot_deg": 0, "scale": null, "recolor": null, "fallback_box": [0.3, 2.1, 0.3], "color": null,
+     "extras": [
+       {"shape": "cyl", "size": [0.15, 0.03], "pos": [0, 0.015, 0], "color": "#0F1722"},
+       {"shape": "cyl", "size": [0.015, 1.8], "pos": [0, 0.93, 0], "color": "#0F1722"},
+       {"shape": "cyl", "size": [0.20, 0.30], "pos": [0, 1.95, 0], "color": "#F2C14E", "unlit": true}
+     ]},
+
+    {"kind": "bookcase", "file": "assets/quaternius-furniture/OBJ/Bookcase_Books.obj", "pos": [-1.611, 0.0, -2.25], "rot_deg": 90, "scale": 0.2671,
+     "recolor": {"Cover1": "#1F3F6E", "Cover2": "#12452A", "Cover3": "#F2F4F7", "Cover4": "#9A6110", "Cover5": "#1F3F6E", "Cover6": "#12452A",
+                 "DarkWood": "#5C3A0E", "Metal": "#8B93A1", "Pages": "#F2F4F7", "Wood1": "#5C3A0E", "Wood2": "#5C3A0E"},
+     "fallback_box": [0.8, 0.9, 0.36], "color": "#5C3A0E"},
+
+    {"kind": "side_table", "file": "assets/quaternius-furniture/OBJ/NightStand.obj", "pos": [1.05, 0.0, -2.96], "rot_deg": 0, "scale": 0.95,
+     "recolor": {"DarkWood": "#5C3A0E", "Wood": "#5C3A0E"}, "fallback_box": [0.4, 0.5, 0.4], "color": "#5C3A0E"},
+
+    {"kind": "plant_pot", "file": null, "pos": [-1.5, 0.0, -2.98], "rot_deg": 0, "scale": null, "recolor": null, "fallback_box": [0.36, 0.30, 0.36], "color": null,
+     "extras": [
+       {"shape": "cyl", "size": [0.18, 0.30], "pos": [0, 0.15, 0], "color": "#F2F4F7"},
+       {"shape": "box", "size": [0.12, 0.55, 0.04], "pos": [0.00, 0.58, 0.00], "rot_deg": [0, 0, 0], "color": "#1E7A46"},
+       {"shape": "box", "size": [0.12, 0.50, 0.04], "pos": [0.07, 0.55, 0.03], "rot_deg": [10, 40, -22], "color": "#12452A"},
+       {"shape": "box", "size": [0.12, 0.50, 0.04], "pos": [-0.07, 0.55, 0.03], "rot_deg": [10, -40, 22], "color": "#1E7A46"},
+       {"shape": "box", "size": [0.12, 0.45, 0.04], "pos": [0.03, 0.52, -0.06], "rot_deg": [-14, 90, -18], "color": "#12452A"},
+       {"shape": "box", "size": [0.12, 0.45, 0.04], "pos": [-0.04, 0.52, -0.06], "rot_deg": [-14, -90, 18], "color": "#1E7A46"}
+     ]}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+ "cap": {
+  "file": "/Users/valmirjunior/dev/alvesaguiar-midia/reels/2026-12-lino-3d-spike/tts/cap1-matilda-eleven-v4.mp3",
+  "clip_s": 2.64,
+  "speech": [
+   0.04,
+   2.5
+  ],
+  "offset": 0.76,
+  "t0": 0.8,
+  "t1": 3.26
+ },
+ "lino": {
+  "file": "/Users/valmirjunior/dev/alvesaguiar-midia/reels/2026-12-lino-3d-spike/tts/lino1-roger-eleven-v4.mp3",
+  "clip_s": 4.16,
+  "speech": [
+   0.07,
+   3.9
+  ],
+  "offset": 3.69,
+  "t0": 3.76,
+  "t1": 7.59
+ },
+ "rule": {
+  "cap_t0": 0.8,
+  "gap": 0.5,
+  "last_end_max": 9.0
+ }
+}

@@ -1,0 +1,381 @@
+{
+ "dur": 10.0,
+ "fps": 30,
+ "w": 1080,
+ "h": 1920,
+ "notes": [
+  "One continuous shot, the same file for style A and style B. No on-screen text.",
+  "Axes: right-handed, y up, room origin at the floor centre, +z toward the camera, back wall at z = -3.2. Every angle is in degrees around +y: 0 faces +z (the camera side), a positive angle turns toward +x (screen right).",
+  "Timing: every beat time is written for the hint timing (cap1 0.80 to 3.20 s, lino1 3.70 to 7.50 s; both durations are HYPOTHESIS until the TTS files exist). After TTS: set each talk beat to the measured start and end; keep lino1 start = cap1 end + 0.5 s; shift every non-blink beat that starts at or after 3.20 s by (measured lino1 start - 3.70); stretch the non-blink beats inside a talk window in proportion to that window; blinks keep their written times. If the last word would end after 9.0 s, stop and ask for a shorter line instead of cutting the reaction.",
+  "Beats are layers. Channels: body (idle, shell_settle), gaze (look_at_other, look_at_camera), head offset (head_tilt, nod), eyes (blink), arms (arm_gesture_small, shrug), mouth (talk). Two beats of one channel never overlap for one creature. A gaze beat turns during t0 to t1 and then holds until the next gaze beat. Head offset, arm and blink beats return to rest by t1. Ease every move in and out; no linear snaps.",
+  "Blink: the eyelid parts of style-a.json are drawn at closed size with the pivot on the top edge. Open eye = eyelid scale_y 0.10 (capybara) or 0.30 (tortoise: heavy, calm lids). A blink runs open, 1.0, open inside its beat.",
+  "No contact (R2): each creature stays inside a vertical cylinder of radius 0.60 m around its mark at every time, gestures and sway included. The marks are 1.72 m apart, so the closest points are never nearer than 0.52 m.",
+  "Heads stay over plain wall: on the back wall, between heights 0.9 m and 1.7 m, nothing but the sofa back (top at or below 0.85 m) and wall. If a furniture model is larger than its note says, scale it down or move it outward; never move a creature mark."
+ ],
+ "lines": [
+  {
+   "id": "cap1",
+   "who": "capybara",
+   "voice": "matilda",
+   "text": "Seu Lino, posso te perguntar uma coisa?",
+   "start_hint": 0.8,
+   "notes": "7 words. Curious, warm, a little quick; the voice rises on 'uma coisa'. Voice name is HYPOTHESIS (cast-bible.md): if the TTS call rejects it, use the bible alternate 'jessica'; if that fails too, 'charlie' (FACT: works) for this spike only."
+  },
+  {
+   "id": "lino1",
+   "who": "tortoise",
+   "voice": "roger",
+   "text": "Pode, sim. Pergunta com calma, que eu explico devagar.",
+   "start_hint": 3.7,
+   "notes": "9 words. Slow and kind, a full stop after 'Pode, sim.', a smile on 'devagar'. Real start = cap1 end + 0.5 s."
+  }
+ ],
+ "room": {
+  "size_m": [
+   3.4,
+   6.4
+  ],
+  "wall_h_m": 5.6,
+  "floor_color": "#5C3A0E",
+  "wall_colors": {
+   "back": "#FFF0C9",
+   "left": "#FFF0C9",
+   "right": "#FFF0C9"
+  },
+  "notes": "A living room as a tall open-front set. The vertical frame sees about 5.5 m of height at the cast, so the walls are 4.6 m high to fill the top of the frame; the plain upper wall is the calm zone for a future hook text. The floor runs to z = +3.2 so the bottom of the frame never leaves it. Colors in frame: \u00c2mbar ramp (floor \u00c2mbar 2, walls \u00c2mbar 5, wood, lamp), Verde ramp (tortoise, plant, one book block, one picture block), Marinho and base neutrals. No Tijolo and no other A\u00e7o tone in this shot (brand guide: at most two accent ramps per frame, plus Marinho). 'against' means the back of the piece touches that wall; 'pos' is the centre of its footprint (for window and picture: the point on the wall under its centre). Recolor every model to the hex values in its note.",
+  "pieces": [
+   {
+    "kind": "rug",
+    "pos": [
+     0.0,
+     -1.2
+    ],
+    "rot_deg": 0,
+    "against": null,
+    "notes": "2.8 m wide (x) by 1.8 m deep (z), flat, #1F3F6E (Marinho). Both creatures stand on it."
+   },
+   {
+    "kind": "sofa",
+    "pos": [
+     0.0,
+     -2.75
+    ],
+    "rot_deg": 0,
+    "against": "back",
+    "notes": "About 1.7 m wide, 0.85 m deep, back top at or below 0.85 m. Body #5B6472, legs #5C3A0E, one cushion #F2C14E, one cushion #F2F4F7."
+   },
+   {
+    "kind": "window",
+    "pos": [
+     0.0,
+     -3.2
+    ],
+    "rot_deg": 0,
+    "against": "back",
+    "notes": "1.1 m wide, 1.5 m high, sill at 1.75 m (above both heads). Frame #1F3F6E, pane #F2F4F7 as a flat unlit plane. No view outside."
+   },
+   {
+    "kind": "picture",
+    "pos": [
+     -1.15,
+     -3.2
+    ],
+    "rot_deg": 0,
+    "against": "back",
+    "notes": "0.5 m wide, 0.65 m high, centre at 2.45 m (well above the capybara's head line). Frame #0F1722; art is two flat blocks, #1E7A46 and #F2C14E. No text, person, flag, map or symbol."
+   },
+   {
+    "kind": "floor_lamp",
+    "pos": [
+     1.5,
+     -2.98
+    ],
+    "rot_deg": 0,
+    "against": null,
+    "notes": "Back right corner. 2.1 m tall, base radius at most 0.15 m, shade from 1.8 m up (above the tortoise's head line). Pole #0F1722, shade #F2C14E, drawn lit (unlit material)."
+   },
+   {
+    "kind": "bookcase",
+    "pos": [
+     -1.52,
+     -2.25
+    ],
+    "rot_deg": 90,
+    "against": "left",
+    "notes": "A low bookcase: 0.8 m wide, 0.36 m deep, at most 0.9 m high (it must stay below the capybara's head line), front faces +x. Carcass #5C3A0E; books as flat blocks #1F3F6E, #12452A, #F2F4F7, #9A6110. No titles. It fills the left edge of the frame."
+   },
+   {
+    "kind": "side_table",
+    "pos": [
+     1.08,
+     -2.95
+    ],
+    "rot_deg": 0,
+    "against": "back",
+    "notes": "0.4 m by 0.4 m, 0.5 m high, #5C3A0E. Top empty or two flat book blocks (#1F3F6E, #F2F4F7)."
+   },
+   {
+    "kind": "plant_pot",
+    "pos": [
+     -1.5,
+     -2.98
+    ],
+    "rot_deg": 0,
+    "against": null,
+    "notes": "Back left corner, behind the capybara (green behind brown; never behind the green tortoise). Floor plant, at most 1.0 m tall in total, radius about 0.18 m. Pot #F2F4F7, leaves #1E7A46 with #12452A undersides."
+   }
+  ],
+  "side_wall_glow": 0.4
+ },
+ "cast": {
+  "capybara": {
+   "mark": [
+    -0.86,
+    -1.2
+   ],
+   "facing_deg": 40,
+   "height_m": 1.55,
+   "notes": "Screen left. Body opened 40 degrees to the camera, the theatre 'cheat out'. Upstage arm = arm_l (the one nearer the tortoise and farther from the camera). The camera sees her right side."
+  },
+  "tortoise": {
+   "mark": [
+    0.86,
+    -1.2
+   ],
+   "facing_deg": -40,
+   "height_m": 1.47,
+   "notes": "Screen right. Body opened 40 degrees to the camera. Upstage arm = arm_r. The camera sees his left side and the shell edge behind him."
+  }
+ },
+ "camera": [
+  {
+   "t": 0.0,
+   "pos": [
+    0.3,
+    1.6,
+    6.8
+   ],
+   "look": [
+    -0.04,
+    1.93,
+    -1.2
+   ],
+   "fov_deg": 36,
+   "notes": "A2 framing: the two-shot spans about 88% of the frame width, feet at about y 1700 px, mouths in three-quarter view. fov is vertical (three.js). Wide two-shot, window between the heads."
+  },
+  {
+   "t": 10.0,
+   "pos": [
+    -0.1,
+    1.55,
+    6.35
+   ],
+   "look": [
+    -0.04,
+    1.82,
+    -1.2
+   ],
+   "fov_deg": 36,
+   "notes": "One slow push-in with a slight drift to the left, eased in and out (smoothstep) over the whole shot. No cut, no shake. Creatures span about 93% of the width at the end."
+  }
+ ],
+ "light": {
+  "key": {
+   "pos": [
+    0.9,
+    3.9,
+    4.4
+   ],
+   "color": "#FFF0C9",
+   "intensity": 2.4,
+   "notes": "Directional, aimed at [0, 1.0, -1.2], soft shadow on. From the front and a little right so both camera-side faces are lit."
+  },
+  "fill": {
+   "pos": [
+    -2.6,
+    1.9,
+    2.4
+   ],
+   "color": "#F2F4F7",
+   "intensity": 0.8,
+   "notes": "Directional, aimed at [0, 1.0, -1.2], no shadow."
+  },
+  "ambient": {
+   "pos": null,
+   "color": "#F2F4F7",
+   "intensity": 0.6,
+   "notes": "Ambient light has no position. All three intensities are starting values: tune so the \u00c2mbar 5 wall does not clip to white and the Verde 1 shell rim keeps its edge."
+  }
+ },
+ "beats": [
+  {
+   "t0": 0.0,
+   "t1": 10.0,
+   "who": "capybara",
+   "action": "idle",
+   "notes": "Breath and sway from style-a.json for the whole shot; in style B the idle clip."
+  },
+  {
+   "t0": 0.0,
+   "t1": 10.0,
+   "who": "tortoise",
+   "action": "idle",
+   "notes": "Slower breath. He starts looking straight ahead of his body (world yaw -40), in his own thoughts."
+  },
+  {
+   "t0": 0.0,
+   "t1": 0.6,
+   "who": "capybara",
+   "action": "look_at_other",
+   "notes": "Head turns from +10 to +30 relative to the body (world yaw 70): a 20 degree cheat toward the camera, not a full profile. Holds to the end of the shot."
+  },
+  {
+   "t0": 0.4,
+   "t1": 0.55,
+   "who": "capybara",
+   "action": "blink",
+   "notes": "Quick blink during the turn."
+  },
+  {
+   "t0": 0.8,
+   "t1": 3.2,
+   "who": "capybara",
+   "action": "talk",
+   "notes": "Line cap1. Jaw follows the audio; small head bob on 'Lino' and 'coisa'."
+  },
+  {
+   "t0": 1.0,
+   "t1": 2.4,
+   "who": "capybara",
+   "action": "arm_gesture_small",
+   "notes": "Upstage arm (arm_l): shoulder 15 degrees forward, forearm to about 50 degrees of flex, paw up, on 'posso te perguntar'; back at rest by t1. Stays inside her 0.60 m cylinder."
+  },
+  {
+   "t0": 1.0,
+   "t1": 2.0,
+   "who": "tortoise",
+   "action": "look_at_other",
+   "notes": "He hears his name and turns slowly: neck -12, head -18 (world yaw -70). Twice as slow as her turn. Holds until 8.0."
+  },
+  {
+   "t0": 1.6,
+   "t1": 1.9,
+   "who": "tortoise",
+   "action": "blink",
+   "notes": "Slow blink (0.3 s) in the middle of the turn."
+  },
+  {
+   "t0": 2.2,
+   "t1": 3.2,
+   "who": "tortoise",
+   "action": "head_tilt",
+   "notes": "Roll 4 degrees toward the camera while he listens to the end of the question."
+  },
+  {
+   "t0": 2.3,
+   "t1": 3.1,
+   "who": "capybara",
+   "action": "head_tilt",
+   "notes": "Roll 6 degrees toward the camera on 'uma coisa?': the question mark of the body."
+  },
+  {
+   "t0": 3.2,
+   "t1": 3.7,
+   "who": "tortoise",
+   "action": "shell_settle",
+   "notes": "His breath before speaking: chest pitches 3 degrees forward and drops 0.015 m, neck counter-rotates so the head stays level, then back. The shell moves with the chest."
+  },
+  {
+   "t0": 3.3,
+   "t1": 3.45,
+   "who": "capybara",
+   "action": "blink",
+   "notes": "She waits for the answer."
+  },
+  {
+   "t0": 3.7,
+   "t1": 7.5,
+   "who": "tortoise",
+   "action": "talk",
+   "notes": "Line lino1. Jaw follows the audio; less head bob than the capybara."
+  },
+  {
+   "t0": 3.8,
+   "t1": 4.5,
+   "who": "tortoise",
+   "action": "nod",
+   "notes": "One slow nod on 'Pode, sim.'"
+  },
+  {
+   "t0": 4.5,
+   "t1": 5.2,
+   "who": "capybara",
+   "action": "nod",
+   "notes": "One nod back after 'Pode, sim.'"
+  },
+  {
+   "t0": 4.6,
+   "t1": 4.9,
+   "who": "tortoise",
+   "action": "blink",
+   "notes": "Slow blink in the pause after 'sim.'"
+  },
+  {
+   "t0": 5.0,
+   "t1": 6.6,
+   "who": "tortoise",
+   "action": "arm_gesture_small",
+   "notes": "Upstage arm (arm_r): slow open hand, forearm to about 40 degrees of flex, palm up, on 'com calma'; lowers by t1. Stays inside his 0.60 m cylinder; the capybara's arms are at rest in this window."
+  },
+  {
+   "t0": 6.1,
+   "t1": 6.25,
+   "who": "capybara",
+   "action": "blink",
+   "notes": ""
+  },
+  {
+   "t0": 6.3,
+   "t1": 7.4,
+   "who": "capybara",
+   "action": "head_tilt",
+   "notes": "Roll 5 degrees away from the camera, listening to 'explico devagar'."
+  },
+  {
+   "t0": 7.0,
+   "t1": 7.3,
+   "who": "tortoise",
+   "action": "blink",
+   "notes": ""
+  },
+  {
+   "t0": 7.8,
+   "t1": 8.6,
+   "who": "capybara",
+   "action": "nod",
+   "notes": "Reaction: two small quick nods, pleased. She keeps looking at him, which sends the viewer's eye to him."
+  },
+  {
+   "t0": 8.0,
+   "t1": 9.0,
+   "who": "tortoise",
+   "action": "look_at_camera",
+   "notes": "Slow turn of neck and head to the lens (about +34 degrees relative to the body) and hold: the explanation is for the viewer."
+  },
+  {
+   "t0": 8.9,
+   "t1": 9.05,
+   "who": "capybara",
+   "action": "blink",
+   "notes": ""
+  },
+  {
+   "t0": 9.3,
+   "t1": 9.6,
+   "who": "tortoise",
+   "action": "blink",
+   "notes": "A slow, warm blink at the lens: the last move of the shot. Hold the pose to 10.0."
+  }
+ ],
+ "a2_note": "A2 changes to this copy (the Fable original in scratch/lino-3d/fable/shot.json is unchanged): camera keys; room.wall_h_m 4.6 to 5.6 (the tighter two-shot puts the feet near the bottom of the frame, so the frame top rises to about 5.4 m on the back wall); room.side_wall_glow 0.4 (a soft bounce on the side walls: emissive = wall colour x glow, read by labrig/room.js)."
+}

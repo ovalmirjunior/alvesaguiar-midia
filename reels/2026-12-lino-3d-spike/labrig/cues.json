@@ -1,0 +1,101 @@
+{
+ "source": "offline Whisper large-v3-turbo word times on audio/voice.wav (scratch/lino-3d/tools/whisper_words.py); placement audio/placement.json",
+ "lines": [
+  {
+   "id": "cap1",
+   "who": "capybara",
+   "t0": 0.67,
+   "t1": 3.1,
+   "words": [
+    [
+     "Seu",
+     0.67,
+     1.02
+    ],
+    [
+     "Lino,",
+     1.02,
+     1.24
+    ],
+    [
+     "posso",
+     1.52,
+     1.96
+    ],
+    [
+     "te",
+     1.96,
+     2.12
+    ],
+    [
+     "perguntar",
+     2.12,
+     2.56
+    ],
+    [
+     "uma",
+     2.56,
+     2.7
+    ],
+    [
+     "coisa?",
+     2.7,
+     3.1
+    ]
+   ]
+  },
+  {
+   "id": "lino1",
+   "who": "tortoise",
+   "t0": 3.68,
+   "t1": 7.52,
+   "words": [
+    [
+     "Pode,",
+     3.68,
+     4.02
+    ],
+    [
+     "sim.",
+     4.28,
+     4.52
+    ],
+    [
+     "Pergunta",
+     4.88,
+     5.42
+    ],
+    [
+     "com",
+     5.42,
+     5.62
+    ],
+    [
+     "calma,",
+     5.62,
+     6.16
+    ],
+    [
+     "que",
+     6.3,
+     6.54
+    ],
+    [
+     "eu",
+     6.54,
+     6.62
+    ],
+    [
+     "explico",
+     6.62,
+     7.0
+    ],
+    [
+     "devagar.",
+     7.0,
+     7.52
+    ]
+   ]
+  }
+ ]
+}

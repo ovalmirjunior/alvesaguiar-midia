@@ -1,0 +1,14 @@
+# Assets of the lino-3d spike (requests/2026-12-05-lino-3d-spike-r2.md in the Vision vault)
+
+Every file in this folder that was not written by the run's own code, with its source URL and licence. Written by the orchestrator (claude-opus-5-5) on 2026-12-05.
+
+| Asset | Files in this folder | Source URL | Licence |
+|---|---|---|---|
+| Quaternius "Furniture Pack - March 2019": Sofa, Bookcase_Books, NightStand (OBJ only; no MTL) | assets/quaternius-furniture/OBJ/Sofa.obj, assets/quaternius-furniture/OBJ/Bookcase_Books.obj, assets/quaternius-furniture/OBJ/NightStand.obj, assets/quaternius-furniture/License.txt | https://quaternius.com/packs/furniture.html (the pack zip was downloaded by the OP from the Google Drive folder that page links; pack manifest sha256 7e61e034fea4c10a3845eb939692a542579a350b5ffe1d3484347de03c8f40cb, 82 files) | CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/ (License.txt in the pack, kept) |
+| Capybara and tortoise meshes, rig (mixamo template), Idle clip (Meshy action 0), basic walking and running clips, textures, thumbnails | meshy/capybara/*, meshy/tortoise/* (result-r2.json holds the full fal result) | fal model meshy/v7.1/text-to-3d, https://fal.ai/models/meshy/v7.1/text-to-3d ; requests 01a246f9-00db-7d80-b676-52a9910b893a (capybara) and 01a246fb-c03b-7452-80f3-308a6048a06d (tortoise), run by the OP 2026-12-05 | fal Terms of Service, https://fal.ai/legal/terms-of-service (read 2026-12-05): Output Content must be used lawfully and in a manner that does not infringe any rights of fal or any third party; fal does not represent that Output Content is original or non-infringing, and similar Output Content may be generated for other users. The orchestrator's text search found no ownership clause; Meshy's own terms were not read (host outside the run's TIER). |
+| Voice clips (ElevenLabs eleven-v4 through OpenRouter; voices matilda, jessica, roger) | tts/cap1-matilda-eleven-v4.mp3, tts/cap1j-jessica-eleven-v4.mp3, tts/lino1-roger-eleven-v4.mp3; audio/voice.wav (the two used clips placed on a 10.0 s track) | https://openrouter.ai (OP-run tool reels/tools/tts-batch.sh, 2026-12-05) | The account's TTS terms, as for every earlier Reel of this repo |
+| three.js 0.169.0 | none in this folder: the pages import /kit/vendor/three-0.169.0/build/three.module.js from reels/kit (read only) | https://threejs.org | MIT (reels/kit vendor copy) |
+
+Not used: Kenney (kenney.nl returned HTTP 403 to the run's request; no retry) and Poly Haven (HDRI files are served from dl.polyhaven.org; no Poly Haven file in this folder).
+Built in code (no external asset): walls, floor, rug, window, picture, floor lamp, plant, cushions, and the style A creatures.
+Not tracked in git (folder .gitignore; the OP at H1, 2026-12-05: "Keep the style B meshes in the media folder, never published"): meshy/ and the style B renders out/b.mp4, out/b-v1.mp4 and out/ab.mp4. They stay on disk on the Mac.

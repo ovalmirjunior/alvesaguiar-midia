@@ -1,0 +1,4 @@
+# lino-3d-spike-r2 TTS: id<TAB>voice<TAB>model<TAB>text (requests/2026-12-05-lino-3d-spike-r2.md; lines from scratch/lino-3d/fable/shot.json). cap1j is the fallback voice for cap1 (voice matilda is a HYPOTHESIS through OpenRouter).
+cap1	matilda	eleven-v4	Seu Lino, posso te perguntar uma coisa?
+cap1j	jessica	eleven-v4	Seu Lino, posso te perguntar uma coisa?
+lino1	roger	eleven-v4	Pode, sim. Pergunta com calma, que eu explico devagar.

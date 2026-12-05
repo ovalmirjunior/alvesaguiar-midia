@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<!-- lino-3d spike, style B (Meshy low-poly toon meshes with an outline): a 10 s vertical shot, 1080x1920 at 30 fps.
+     Page contract: window.DUR, window.setT(t), window.READY, window.MOUTH(t). The frame depends only on t.
+     While a GLB listed in style-b.json is missing the page shows an error text and READY stays false. -->
+<script type="importmap">{"imports":{"three":"/kit/vendor/three-0.169.0/build/three.module.js"}}</script>
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0A0C10}
+#c{position:absolute;inset:0;width:1080px;height:1920px}
+#err{position:absolute;left:40px;right:40px;top:200px;margin:0;padding:24px;background:#0A0C10;color:#F2C14E;font:32px/1.35 monospace;white-space:pre-wrap;word-break:break-all;border:4px solid #F2C14E}
+</style>
+</head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+import { startPage } from './page.js';
+startPage('b');
+</script></body></html>

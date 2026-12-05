@@ -1,0 +1,73 @@
+{
+  "note": "Style B inputs (Meshy v7.1 text-to-3d on fal, rig template mixamo; animation_glb.glb holds the mesh, the skin and the Idle clip 'Armature|Idle|baselayer', 4.0 s). Paths are relative to the spike folder (a path that starts with / is taken from the served root). height_m = style-a.json height_m (top of the rest pose). palette: the base colour texture is mapped by luminance (sRGB-encoded Rec.709 luma of the texel) to the creature's ramp of brand-guide.md: colors[i] is used where luma is below edges[i] (the last colour above the last edge). mouth: Meshy gives no jaw bone, so a dark flattened ellipsoid is placed on the head bone from the mesh (see style_b.js findMouth); front_frac, y_frac, len_frac, open_h are the placement knobs.",
+  "creatures": {
+    "capybara": {
+      "rigged_glb": "meshy/capybara/animation_glb.glb",
+      "idle_glb": "meshy/capybara/animation_glb.glb",
+      "height_m": 1.546,
+      "palette": {
+        "edges": [
+          0.04,
+          0.1,
+          0.18,
+          0.5,
+          0.86,
+          0.95
+        ],
+        "colors": [
+          "#0A0C10",
+          "#1E1206",
+          "#5C3A0E",
+          "#9A6110",
+          "#F2C14E",
+          "#FFF0C9",
+          "#F2F4F7"
+        ]
+      },
+      "mouth": {
+        "bone": "Head",
+        "color": "#0A0C10",
+        "front_frac": 0.1,
+        "y_frac": 0.28,
+        "len_frac": 0.32,
+        "open_h": 0.04,
+        "line_h": 0.008
+      },
+      "reach_limit_m": 0.58
+    },
+    "tortoise": {
+      "rigged_glb": "meshy/tortoise/animation_glb.glb",
+      "idle_glb": "meshy/tortoise/animation_glb.glb",
+      "height_m": 1.472,
+      "palette": {
+        "edges": [
+          0.04,
+          0.1,
+          0.19,
+          0.42,
+          0.78,
+          0.92
+        ],
+        "colors": [
+          "#0A0C10",
+          "#0A1F14",
+          "#12452A",
+          "#1E7A46",
+          "#7FD3A0",
+          "#DDF5E7",
+          "#F2F4F7"
+        ]
+      },
+      "mouth": {
+        "bone": "Head",
+        "color": "#0A0C10",
+        "front_frac": 0.1,
+        "y_frac": 0.35,
+        "len_frac": 0.26,
+        "open_h": 0.04,
+        "line_h": 0.006
+      },
+      "reach_limit_m": 0.58
+    }
+  }
+}

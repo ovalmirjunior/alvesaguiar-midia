@@ -1,0 +1,5 @@
+# Style B (Meshy) meshes and style B renders stay on disk and are never published (the OP at H1, 2026-12-05).
+meshy/
+out/b.mp4
+out/b-v1.mp4
+out/ab.mp4
