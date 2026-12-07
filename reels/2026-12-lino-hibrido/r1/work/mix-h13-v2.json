@@ -1,0 +1,224 @@
+{
+  "sr": 48000,
+  "durationInFrames": 565,
+  "clips": [
+    {
+      "clip": "clips/s1.mp4",
+      "fileIn": 13,
+      "fileOut": 188,
+      "start": 0,
+      "note": "one continuous piece: the voice of c2l runs on under Ta (an L-cut)",
+      "speech_window": [
+        0.66,
+        6.66
+      ],
+      "speech_rms": 0.1793286891093577,
+      "gain_db": -3.48937055519811,
+      "edge_fades_ms": 10
+    },
+    {
+      "clip": "clips/s2.mp4",
+      "fileIn": 0,
+      "fileOut": 24,
+      "start": 244,
+      "speech_window": [
+        1.04,
+        6.74
+      ],
+      "speech_rms": 0.17895416173880693,
+      "gain_db": -3.471211134035384,
+      "edge_fades_ms": 10
+    },
+    {
+      "clip": "clips/s2.mp4",
+      "fileIn": 24,
+      "fileOut": 180,
+      "start": 337,
+      "speech_window": [
+        1.04,
+        6.74
+      ],
+      "speech_rms": 0.17895416173880693,
+      "gain_db": -3.471211134035384,
+      "edge_fades_ms": 10
+    }
+  ],
+  "events": [
+    {
+      "sound": "typing",
+      "time": 4.225,
+      "samples": 1200
+    },
+    {
+      "sound": "typing",
+      "time": 4.285714285714286,
+      "samples": 1200
+    },
+    {
+      "sound": "typing",
+      "time": 4.346428571428571,
+      "samples": 1200
+    },
+    {
+      "sound": "typing",
+      "time": 4.407142857142857,
+      "samples": 1200
+    },
+    {
+      "sound": "typing",
+      "time": 4.4678571428571425,
+      "samples": 1200
+    },
+    {
+      "sound": "typing",
+      "time": 4.5285714285714285,
+      "samples": 1200
+    },
+    {
+      "sound": "typing",
+      "time": 4.5892857142857135,
+      "samples": 1200
+    },
+    {
+      "sound": "typing",
+      "time": 4.6499999999999995,
+      "samples": 1200
+    },
+    {
+      "sound": "typing",
+      "time": 7.292,
+      "samples": 1200
+    },
+    {
+      "sound": "typing",
+      "time": 7.364571428571429,
+      "samples": 1200
+    },
+    {
+      "sound": "typing",
+      "time": 7.437142857142857,
+      "samples": 1200
+    },
+    {
+      "sound": "typing",
+      "time": 7.509714285714286,
+      "samples": 1200
+    },
+    {
+      "sound": "typing",
+      "time": 7.582285714285714,
+      "samples": 1200
+    },
+    {
+      "sound": "typing",
+      "time": 7.654857142857143,
+      "samples": 1200
+    },
+    {
+      "sound": "typing",
+      "time": 7.727428571428572,
+      "samples": 1200
+    },
+    {
+      "sound": "typing",
+      "time": 7.8,
+      "samples": 1200
+    },
+    {
+      "sound": "typing",
+      "time": 11.35,
+      "samples": 1200
+    },
+    {
+      "sound": "typing",
+      "time": 11.417857142857143,
+      "samples": 1200
+    },
+    {
+      "sound": "typing",
+      "time": 11.485714285714286,
+      "samples": 1200
+    },
+    {
+      "sound": "typing",
+      "time": 11.553571428571429,
+      "samples": 1200
+    },
+    {
+      "sound": "typing",
+      "time": 11.62142857142857,
+      "samples": 1200
+    },
+    {
+      "sound": "typing",
+      "time": 11.689285714285713,
+      "samples": 1200
+    },
+    {
+      "sound": "typing",
+      "time": 11.757142857142856,
+      "samples": 1200
+    },
+    {
+      "sound": "typing",
+      "time": 11.825,
+      "samples": 1200
+    },
+    {
+      "sound": "check",
+      "time": 4.875,
+      "samples": 5760
+    },
+    {
+      "sound": "whoosh",
+      "time": 4.04,
+      "samples": 6720
+    },
+    {
+      "sound": "whoosh",
+      "time": 7.25,
+      "samples": 6720
+    },
+    {
+      "sound": "whoosh",
+      "time": 11.12,
+      "samples": 6720
+    },
+    {
+      "sound": "pop",
+      "time": 4.125,
+      "samples": 4320
+    },
+    {
+      "sound": "pop",
+      "time": 7.375,
+      "samples": 4320
+    },
+    {
+      "sound": "pop",
+      "time": 11.25,
+      "samples": 4320
+    },
+    {
+      "sound": "pop",
+      "time": 15.75,
+      "samples": 4320
+    },
+    {
+      "sound": "pop",
+      "time": 17.5,
+      "samples": 4320
+    },
+    {
+      "sound": "pop",
+      "time": 20.541666666666668,
+      "samples": 4320
+    }
+  ],
+  "bed_description": "one low warm chord pad, synthesized, Reel 0 to 23.542 s, at least 14 dB under the voices while a voice speaks, 4 dB higher from 6.2 s to 14.0 s (no voice), fades 0.3 s",
+  "bed_margin_db": 14.0,
+  "room_tone": "lowpassed seeded noise x 0.004",
+  "peak_before_normalization": 0.7653546021630268,
+  "peak_before_loudnorm": 0.89,
+  "loudnorm": "I=-14:TP=-1.5:LRA=11"
+}

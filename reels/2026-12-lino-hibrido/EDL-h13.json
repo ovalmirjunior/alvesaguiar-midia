@@ -1,0 +1,48 @@
+{
+ "about": "Edit decision list of Reel h13 (lino-13-flow, 2026-12-07), written by the orchestrator. 24 fps, 1080x1920. Frames are Reel frames; srcIn and srcOut are source frames, srcOut exclusive. Variant h13 uses s2.mp4 (crop with zoom, assembly.md section 8 repair 1); variant h13b is the same list with s2c.mp4 (logo covered) for every s2 segment.",
+ "fps": 24,
+ "durationInFrames": 565,
+ "picture": [
+  {"name": "S1a", "src": "s1", "srcIn": 13, "srcOut": 111, "start": 0, "dur": 98, "people": true,
+   "zoomOut": {"from": 92, "to": 97, "s0": 1.0, "s1": 1.15, "origin": "the tablet centre in Seu Lino's lap, measured on s1 source frame 110"}},
+  {"name": "Ta", "src": "t", "srcIn": 5, "srcOut": 58, "start": 98, "dur": 53, "people": false,
+   "zoomIn": {"frames": 6, "s0": 1.08, "s1": 1.0, "origin": [540, 1020]}},
+  {"name": "S1b", "src": "s1", "srcIn": 164, "srcOut": 188, "start": 151, "dur": 24, "people": true,
+   "zoomIn": {"frames": 6, "s0": 1.06, "s1": 1.0, "origin": [540, 960]},
+   "zoomOut": {"from": 169, "to": 174, "s0": 1.0, "s1": 1.15, "origin": "the raised tablet centre, measured on s1 source frame 187"}},
+  {"name": "Tb", "src": "t", "srcIn": 58, "srcOut": 127, "start": 175, "dur": 69, "people": false,
+   "zoomIn": {"frames": 6, "s0": 1.08, "s1": 1.0, "origin": [540, 1020]}},
+  {"name": "P", "src": "s2", "srcIn": 0, "srcOut": 24, "start": 244, "dur": 24, "people": true,
+   "zoomIn": {"frames": 6, "s0": 1.06, "s1": 1.0, "origin": [540, 960]}},
+  {"name": "Tc", "src": "t", "srcIn": 142, "srcOut": 211, "start": 268, "dur": 69, "people": false,
+   "zoomIn": {"frames": 6, "s0": 1.08, "s1": 1.0, "origin": [540, 1020]}},
+  {"name": "S2", "src": "s2", "srcIn": 24, "srcOut": 180, "start": 337, "dur": 156, "people": true,
+   "zoomIn": {"frames": 6, "s0": 1.06, "s1": 1.0, "origin": [540, 960]}},
+  {"name": "END", "src": "endcard", "start": 493, "dur": 72, "people": false}
+ ],
+ "audio": [
+  {"clip": "clips/s1.mp4", "fileIn": 13, "fileOut": 188, "start": 0, "note": "one continuous piece: the voice of c2l runs on under Ta (an L-cut)"},
+  {"clip": "clips/s2.mp4", "fileIn": 0, "fileOut": 24, "start": 244},
+  {"clip": "clips/s2.mp4", "fileIn": 24, "fileOut": 180, "start": 337}
+ ],
+ "overlays": {
+  "hook": {"from": 0, "to": 57, "noEnter": true, "lines": [["13º veio", "#F2F4F7"], ["pela metade?", "#F2C14E"]], "size": 96, "box": [60, 268, 1020, 510], "note": "assembly.md 4.1, the smaller variant (heads of s1 reach about y 495)"},
+  "cards": [
+   {"id": "A", "big": "1ª PARCELA: ATÉ 30/11", "small": "adiantamento · Lei 4.749/1965, art. 2º", "from": 99, "to": 164, "tie": "the word primeira of c2l, Reel frame 99"},
+   {"id": "B", "big": "MAS O RESTO: ATÉ 20/12", "small": "Lei 4.749/1965, art. 1º", "from": 177, "to": 262},
+   {"id": "C", "lines": ["O RESTO, COMPENSADO", "O ADIANTAMENTO"], "small": "Lei 4.749/1965, art. 1º", "from": 270, "to": 350, "note": "assembly.md 4.2 card C layout"},
+   {"id": "D", "big": "CONFIRA O CONTRACHEQUE", "small": "a data e o valor", "from": 378, "to": 417, "tie": "the word confira of c3l, Reel frame 378"}
+  ],
+  "ask": {"from": 420, "to": 492, "lines": [["Mande para quem", "#F2F4F7"], ["recebe o 13º", "#F2C14E"]], "size": 88, "box": [60, 268, 1020, 510], "tie": "the word Mande of c4l, Reel frame 420"},
+  "badge": {"from": 0, "to": 492},
+  "endcard": {"from": 493, "to": 564, "strings": "assembly.md 4.6, unchanged"},
+  "captions": "assembly.md 4.4: the 28 words of talk-words.json, Reel time = clip time less 0.541667 for s1 words, clip time plus 13.041667 for s2 words (s2 frame 24 is Reel frame 337)"
+ },
+ "sound": {
+  "bed": "one low warm chord pad, synthesized, Reel 0 to 23.542 s, at least 14 dB under the voices while a voice speaks, 4 dB higher from 6.2 s to 14.0 s (no voice), fades 0.3 s",
+  "typing": [[4.225, 4.675], [7.292, 7.825], [11.35, 11.85]],
+  "check": [4.875],
+  "whoosh": [4.04, 7.25, 11.12],
+  "pops": "on the first frame of cards A, B, C, D, the ask plate and the end card"
+ }
+}

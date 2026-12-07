@@ -1,0 +1,1189 @@
+{
+  "id": "h13",
+  "reel": "r1",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 565,
+  "durationS": 23.541666666666668,
+  "segments": [
+    {
+      "name": "S1a",
+      "kind": "s1",
+      "startFrame": 0,
+      "durFrames": 98,
+      "people": true,
+      "src": "r1/work/static/s1.mp4",
+      "sourceInFrame": 13,
+      "sourceOutFrame": 111,
+      "zoomOut": {
+        "from": 92,
+        "to": 97,
+        "s0": 1.0,
+        "s1": 1.15,
+        "measuredSourceFrame": 110,
+        "measuredTabletBox": [
+          48,
+          1267,
+          510,
+          1427
+        ],
+        "originX": 279.0,
+        "originY": 1347.0
+      }
+    },
+    {
+      "name": "Ta",
+      "kind": "t",
+      "startFrame": 98,
+      "durFrames": 53,
+      "people": false,
+      "src": "r1/work/static/t.mp4",
+      "sourceInFrame": 5,
+      "sourceOutFrame": 58,
+      "zoomIn": {
+        "frames": 6,
+        "s0": 1.08,
+        "s1": 1.0,
+        "originX": 540,
+        "originY": 1020
+      }
+    },
+    {
+      "name": "S1b",
+      "kind": "s1",
+      "startFrame": 151,
+      "durFrames": 24,
+      "people": true,
+      "src": "r1/work/static/s1.mp4",
+      "sourceInFrame": 164,
+      "sourceOutFrame": 188,
+      "zoomIn": {
+        "frames": 6,
+        "s0": 1.06,
+        "s1": 1.0,
+        "originX": 540,
+        "originY": 960
+      },
+      "zoomOut": {
+        "from": 18,
+        "to": 23,
+        "s0": 1.0,
+        "s1": 1.15,
+        "measuredSourceFrame": 187,
+        "measuredTabletBox": [
+          250,
+          1040,
+          715,
+          1428
+        ],
+        "originX": 482.5,
+        "originY": 1234.0
+      }
+    },
+    {
+      "name": "Tb",
+      "kind": "t",
+      "startFrame": 175,
+      "durFrames": 69,
+      "people": false,
+      "src": "r1/work/static/t.mp4",
+      "sourceInFrame": 58,
+      "sourceOutFrame": 127,
+      "zoomIn": {
+        "frames": 6,
+        "s0": 1.08,
+        "s1": 1.0,
+        "originX": 540,
+        "originY": 1020
+      }
+    },
+    {
+      "name": "P",
+      "kind": "s2",
+      "startFrame": 244,
+      "durFrames": 24,
+      "people": true,
+      "src": "r1/work/static/s2.mp4",
+      "sourceInFrame": 0,
+      "sourceOutFrame": 24,
+      "zoomIn": {
+        "frames": 6,
+        "s0": 1.06,
+        "s1": 1.0,
+        "originX": 540,
+        "originY": 960
+      }
+    },
+    {
+      "name": "Tc",
+      "kind": "t",
+      "startFrame": 268,
+      "durFrames": 69,
+      "people": false,
+      "src": "r1/work/static/t.mp4",
+      "sourceInFrame": 142,
+      "sourceOutFrame": 211,
+      "zoomIn": {
+        "frames": 6,
+        "s0": 1.08,
+        "s1": 1.0,
+        "originX": 540,
+        "originY": 1020
+      }
+    },
+    {
+      "name": "S2",
+      "kind": "s2",
+      "startFrame": 337,
+      "durFrames": 156,
+      "people": true,
+      "src": "r1/work/static/s2.mp4",
+      "sourceInFrame": 24,
+      "sourceOutFrame": 180,
+      "zoomIn": {
+        "frames": 6,
+        "s0": 1.06,
+        "s1": 1.0,
+        "originX": 540,
+        "originY": 960
+      }
+    },
+    {
+      "name": "END",
+      "kind": "endcard",
+      "startFrame": 493,
+      "durFrames": 72,
+      "people": false
+    }
+  ],
+  "audio": [
+    {
+      "clip": "clips/s1.mp4",
+      "fileIn": 13,
+      "fileOut": 188,
+      "start": 0,
+      "note": "one continuous piece: the voice of c2l runs on under Ta (an L-cut)"
+    },
+    {
+      "clip": "clips/s2.mp4",
+      "fileIn": 0,
+      "fileOut": 24,
+      "start": 244
+    },
+    {
+      "clip": "clips/s2.mp4",
+      "fileIn": 24,
+      "fileOut": 180,
+      "start": 337
+    }
+  ],
+  "sound": {
+    "bed": "one low warm chord pad, synthesized, Reel 0 to 23.542 s, at least 14 dB under the voices while a voice speaks, 4 dB higher from 6.2 s to 14.0 s (no voice), fades 0.3 s",
+    "typing": [
+      [
+        4.225,
+        4.675
+      ],
+      [
+        7.292,
+        7.825
+      ],
+      [
+        11.35,
+        11.85
+      ]
+    ],
+    "check": [
+      4.875
+    ],
+    "whoosh": [
+      4.04,
+      7.25,
+      11.12
+    ],
+    "pops": "on the first frame of cards A, B, C, D, the ask plate and the end card"
+  },
+  "cards": [
+    {
+      "id": "hook",
+      "big": "",
+      "small": "",
+      "bigSize": 76,
+      "smallSize": 34,
+      "smallY": 408,
+      "from": 0,
+      "to": 58,
+      "x": 60,
+      "top": 268,
+      "width": 960,
+      "height": 242,
+      "lines": [
+        [
+          "13º veio",
+          "#F2F4F7",
+          96,
+          284
+        ],
+        [
+          "pela metade?",
+          "#F2C14E",
+          96,
+          400
+        ]
+      ],
+      "box": [
+        60,
+        268,
+        1020,
+        522
+      ],
+      "noEnter": true,
+      "textBoxes": [
+        [
+          358.0,
+          308,
+          722.0,
+          386
+        ],
+        [
+          199.0,
+          430,
+          881.0,
+          526
+        ]
+      ]
+    },
+    {
+      "id": "A",
+      "big": "1ª PARCELA: ATÉ 30/11",
+      "small": "adiantamento · Lei 4.749/1965, art. 2º",
+      "bigSize": 76,
+      "smallSize": 34,
+      "smallY": 408,
+      "from": 99,
+      "to": 165,
+      "width": 899.0,
+      "box": [
+        90.5,
+        268,
+        989.5,
+        490
+      ],
+      "textBoxes": [
+        [
+          135.5,
+          296,
+          944.5,
+          384
+        ],
+        [
+          218.5,
+          412,
+          861.5,
+          450
+        ]
+      ]
+    },
+    {
+      "id": "B",
+      "big": "MAS O RESTO: ATÉ 20/12",
+      "small": "Lei 4.749/1965, art. 1º",
+      "bigSize": 76,
+      "smallSize": 34,
+      "smallY": 408,
+      "from": 177,
+      "to": 263,
+      "width": 991.0,
+      "box": [
+        44.5,
+        268,
+        1035.5,
+        490
+      ],
+      "textBoxes": [
+        [
+          89.5,
+          296,
+          990.5,
+          384
+        ],
+        [
+          362.5,
+          412,
+          717.5,
+          450
+        ]
+      ]
+    },
+    {
+      "id": "C",
+      "big": "",
+      "small": "Lei 4.749/1965, art. 1º",
+      "bigSize": 76,
+      "smallSize": 34,
+      "smallY": 408,
+      "from": 270,
+      "to": 351,
+      "x": 60,
+      "top": 268,
+      "width": 960,
+      "height": 262,
+      "lines": [
+        [
+          "O RESTO, COMPENSADO",
+          "#F2C14E",
+          64,
+          276
+        ],
+        [
+          "O ADIANTAMENTO",
+          "#F2C14E",
+          64,
+          352
+        ],
+        [
+          "Lei 4.749/1965, art. 1º",
+          "#F2F4F7",
+          34,
+          446
+        ]
+      ],
+      "box": [
+        60,
+        268,
+        1020,
+        542
+      ],
+      "noEnter": false,
+      "textBoxes": [
+        [
+          157.0,
+          298,
+          923.0,
+          352
+        ],
+        [
+          246.0,
+          374,
+          834.0,
+          420
+        ],
+        [
+          362.5,
+          450,
+          717.5,
+          488
+        ]
+      ]
+    },
+    {
+      "id": "D",
+      "big": "CONFIRA O CONTRACHEQUE",
+      "small": "a data e o valor",
+      "bigSize": 64,
+      "smallSize": 34,
+      "smallY": 408,
+      "from": 378,
+      "to": 418,
+      "width": 995.0,
+      "box": [
+        42.5,
+        268,
+        1037.5,
+        490
+      ],
+      "textBoxes": [
+        [
+          87.5,
+          312,
+          992.5,
+          365
+        ],
+        [
+          406.0,
+          419,
+          674.0,
+          444
+        ]
+      ]
+    },
+    {
+      "id": "ask",
+      "big": "",
+      "small": "",
+      "bigSize": 76,
+      "smallSize": 34,
+      "smallY": 408,
+      "from": 420,
+      "to": 493,
+      "x": 60,
+      "top": 268,
+      "width": 960,
+      "height": 242,
+      "lines": [
+        [
+          "Mande para quem",
+          "#F2F4F7",
+          88,
+          288
+        ],
+        [
+          "recebe o 13º",
+          "#F2C14E",
+          88,
+          396
+        ]
+      ],
+      "box": [
+        60,
+        268,
+        1020,
+        522
+      ],
+      "noEnter": false,
+      "textBoxes": [
+        [
+          126.0,
+          316,
+          954.0,
+          404
+        ],
+        [
+          274.0,
+          422,
+          806.0,
+          490
+        ]
+      ]
+    }
+  ],
+  "end": {
+    "startFrame": 493,
+    "durFrames": 72,
+    "fadeFrames": 5,
+    "label": "DÉCIMO TERCEIRO SALÁRIO",
+    "headline": [
+      "Mande para",
+      "quem recebe",
+      "o 13º."
+    ],
+    "headlineSize": 108,
+    "boxes": [
+      [
+        110,
+        318,
+        860,
+        420
+      ],
+      [
+        110,
+        600,
+        860,
+        640
+      ],
+      [
+        110,
+        663,
+        676,
+        767
+      ],
+      [
+        110,
+        787,
+        702,
+        891
+      ],
+      [
+        110,
+        914,
+        393,
+        989
+      ],
+      [
+        110,
+        1120,
+        850,
+        1320
+      ],
+      [
+        110,
+        1370,
+        700,
+        1435
+      ],
+      [
+        110,
+        1440,
+        600,
+        1480
+      ],
+      [
+        110,
+        1510,
+        650,
+        1550
+      ]
+    ],
+    "poppinsHeadlineBoxes": [
+      [
+        110,
+        694,
+        786,
+        803
+      ],
+      [
+        110,
+        818,
+        847,
+        927
+      ],
+      [
+        110,
+        942,
+        388,
+        1023
+      ]
+    ]
+  },
+  "captions": [
+    {
+      "w": "Meu",
+      "spk": "J",
+      "clip": "c1j",
+      "seg": "s1",
+      "fa": 0.66,
+      "fb": 1.26,
+      "a": 0.11833333333333333,
+      "b": 0.7183333333333334,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        414.5,
+        1469,
+        665.5,
+        1565
+      ],
+      "from": 2,
+      "to": 17
+    },
+    {
+      "w": "décimo",
+      "spk": "J",
+      "clip": "c1j",
+      "seg": "s1",
+      "fa": 1.26,
+      "fb": 1.78,
+      "a": 0.7183333333333334,
+      "b": 1.2383333333333333,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        326.5,
+        1455,
+        753.5,
+        1565
+      ],
+      "from": 17,
+      "to": 29
+    },
+    {
+      "w": "veio",
+      "spk": "J",
+      "clip": "c1j",
+      "seg": "s1",
+      "fa": 1.78,
+      "fb": 2.02,
+      "a": 1.2383333333333333,
+      "b": 1.4783333333333335,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        416.0,
+        1459,
+        664.0,
+        1565
+      ],
+      "from": 29,
+      "to": 35
+    },
+    {
+      "w": "pela",
+      "spk": "J",
+      "clip": "c1j",
+      "seg": "s1",
+      "fa": 2.02,
+      "fb": 2.26,
+      "a": 1.4783333333333335,
+      "b": 1.718333333333333,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        411.0,
+        1465,
+        669.0,
+        1592
+      ],
+      "from": 35,
+      "to": 41
+    },
+    {
+      "w": "metade!",
+      "spk": "J",
+      "clip": "c1j",
+      "seg": "s1",
+      "fa": 2.26,
+      "fb": 2.9,
+      "a": 1.718333333333333,
+      "b": 2.358333333333333,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        297.5,
+        1465,
+        782.5,
+        1565
+      ],
+      "from": 41,
+      "to": 59
+    },
+    {
+      "w": "Calma,",
+      "spk": "L",
+      "clip": "c2l",
+      "seg": "s1",
+      "fa": 3.3,
+      "fb": 3.9,
+      "a": 2.758333333333333,
+      "b": 3.358333333333333,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        333.0,
+        1465,
+        747.0,
+        1577
+      ],
+      "from": 65,
+      "to": 82
+    },
+    {
+      "w": "João!",
+      "spk": "L",
+      "clip": "c2l",
+      "seg": "s1",
+      "fa": 3.98,
+      "fb": 4.14,
+      "a": 3.438333333333333,
+      "b": 3.5983333333333327,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        376.5,
+        1463,
+        703.5,
+        1565
+      ],
+      "from": 82,
+      "to": 88
+    },
+    {
+      "w": "A",
+      "spk": "L",
+      "clip": "c2l",
+      "seg": "s1",
+      "fa": 4.48,
+      "fb": 4.68,
+      "a": 3.938333333333334,
+      "b": 4.138333333333333,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        490.5,
+        1469,
+        589.5,
+        1564
+      ],
+      "from": 94,
+      "to": 99
+    },
+    {
+      "w": "primeira",
+      "spk": "L",
+      "clip": "c2l",
+      "seg": "s1",
+      "fa": 4.68,
+      "fb": 4.98,
+      "a": 4.138333333333333,
+      "b": 4.4383333333333335,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        296.5,
+        1459,
+        783.5,
+        1592
+      ],
+      "from": 99,
+      "to": 106
+    },
+    {
+      "w": "parcela",
+      "spk": "L",
+      "clip": "c2l",
+      "seg": "s1",
+      "fa": 4.98,
+      "fb": 5.6,
+      "a": 4.4383333333333335,
+      "b": 5.058333333333333,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        322.0,
+        1465,
+        758.0,
+        1592
+      ],
+      "from": 106,
+      "to": 121
+    },
+    {
+      "w": "é",
+      "spk": "L",
+      "clip": "c2l",
+      "seg": "s1",
+      "fa": 5.6,
+      "fb": 5.7,
+      "a": 5.058333333333333,
+      "b": 5.158333333333334,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        497.0,
+        1455,
+        583.0,
+        1565
+      ],
+      "from": 121,
+      "to": 123
+    },
+    {
+      "w": "um",
+      "spk": "L",
+      "clip": "c2l",
+      "seg": "s1",
+      "fa": 5.7,
+      "fb": 5.82,
+      "a": 5.158333333333334,
+      "b": 5.278333333333333,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        439.0,
+        1483,
+        641.0,
+        1565
+      ],
+      "from": 123,
+      "to": 126
+    },
+    {
+      "w": "adiantamento.",
+      "spk": "L",
+      "clip": "c2l",
+      "seg": "s1",
+      "fa": 5.82,
+      "fb": 6.66,
+      "a": 5.278333333333333,
+      "b": 6.118333333333333,
+      "size": 84,
+      "baseline": 1553,
+      "box": [
+        203.5,
+        1474,
+        876.5,
+        1565
+      ],
+      "from": 126,
+      "to": 149
+    },
+    {
+      "w": "Então,",
+      "spk": "L",
+      "clip": "c3l",
+      "seg": "s2",
+      "fa": 1.04,
+      "fb": 1.54,
+      "a": 14.081666666666665,
+      "b": 14.581666666666665,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        361.5,
+        1463,
+        718.5,
+        1577
+      ],
+      "from": 337,
+      "to": 352
+    },
+    {
+      "w": "até",
+      "spk": "L",
+      "clip": "c3l",
+      "seg": "s2",
+      "fa": 1.72,
+      "fb": 1.86,
+      "a": 14.761666666666665,
+      "b": 14.901666666666666,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        440.5,
+        1455,
+        639.5,
+        1565
+      ],
+      "from": 354,
+      "to": 357
+    },
+    {
+      "w": "o",
+      "spk": "L",
+      "clip": "c3l",
+      "seg": "s2",
+      "fa": 1.86,
+      "fb": 1.98,
+      "a": 14.901666666666666,
+      "b": 15.021666666666667,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        496.0,
+        1482,
+        584.0,
+        1565
+      ],
+      "from": 357,
+      "to": 360
+    },
+    {
+      "w": "dia",
+      "spk": "L",
+      "clip": "c3l",
+      "seg": "s2",
+      "fa": 1.98,
+      "fb": 2.12,
+      "a": 15.021666666666667,
+      "b": 15.161666666666667,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        442.5,
+        1459,
+        637.5,
+        1565
+      ],
+      "from": 360,
+      "to": 363
+    },
+    {
+      "w": "vinte,",
+      "spk": "L",
+      "clip": "c3l",
+      "seg": "s2",
+      "fa": 2.12,
+      "fb": 2.5,
+      "a": 15.161666666666667,
+      "b": 15.541666666666666,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        378.0,
+        1459,
+        702.0,
+        1577
+      ],
+      "from": 363,
+      "to": 375
+    },
+    {
+      "w": "confira",
+      "spk": "L",
+      "clip": "c3l",
+      "seg": "s2",
+      "fa": 2.7,
+      "fb": 3.12,
+      "a": 15.741666666666667,
+      "b": 16.161666666666665,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        337.5,
+        1459,
+        742.5,
+        1565
+      ],
+      "from": 377,
+      "to": 387
+    },
+    {
+      "w": "o",
+      "spk": "L",
+      "clip": "c3l",
+      "seg": "s2",
+      "fa": 3.12,
+      "fb": 3.3,
+      "a": 16.161666666666665,
+      "b": 16.341666666666665,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        496.0,
+        1482,
+        584.0,
+        1565
+      ],
+      "from": 387,
+      "to": 391
+    },
+    {
+      "w": "contracheque.",
+      "spk": "L",
+      "clip": "c3l",
+      "seg": "s2",
+      "fa": 3.3,
+      "fb": 3.96,
+      "a": 16.341666666666665,
+      "b": 17.001666666666665,
+      "size": 84,
+      "baseline": 1553,
+      "box": [
+        212.0,
+        1479,
+        868.0,
+        1587
+      ],
+      "from": 391,
+      "to": 410
+    },
+    {
+      "w": "Mande",
+      "spk": "L",
+      "clip": "c4l",
+      "seg": "s2",
+      "fa": 4.46,
+      "fb": 4.74,
+      "a": 17.501666666666665,
+      "b": 17.781666666666666,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        343.5,
+        1465,
+        736.5,
+        1565
+      ],
+      "from": 419,
+      "to": 426
+    },
+    {
+      "w": "para",
+      "spk": "L",
+      "clip": "c4l",
+      "seg": "s2",
+      "fa": 4.74,
+      "fb": 4.94,
+      "a": 17.781666666666666,
+      "b": 17.981666666666666,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        401.0,
+        1482,
+        679.0,
+        1592
+      ],
+      "from": 426,
+      "to": 431
+    },
+    {
+      "w": "quem",
+      "spk": "L",
+      "clip": "c4l",
+      "seg": "s2",
+      "fa": 4.94,
+      "fb": 5.16,
+      "a": 17.981666666666666,
+      "b": 18.201666666666668,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        371.5,
+        1483,
+        708.5,
+        1592
+      ],
+      "from": 431,
+      "to": 436
+    },
+    {
+      "w": "recebe",
+      "spk": "L",
+      "clip": "c4l",
+      "seg": "s2",
+      "fa": 5.16,
+      "fb": 5.66,
+      "a": 18.201666666666668,
+      "b": 18.701666666666668,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        344.5,
+        1465,
+        735.5,
+        1565
+      ],
+      "from": 436,
+      "to": 448
+    },
+    {
+      "w": "o",
+      "spk": "L",
+      "clip": "c4l",
+      "seg": "s2",
+      "fa": 5.66,
+      "fb": 5.74,
+      "a": 18.701666666666668,
+      "b": 18.781666666666666,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        496.0,
+        1482,
+        584.0,
+        1565
+      ],
+      "from": 448,
+      "to": 450
+    },
+    {
+      "w": "décimo",
+      "spk": "L",
+      "clip": "c4l",
+      "seg": "s2",
+      "fa": 5.74,
+      "fb": 6.14,
+      "a": 18.781666666666666,
+      "b": 19.18166666666667,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        326.5,
+        1455,
+        753.5,
+        1565
+      ],
+      "from": 450,
+      "to": 460
+    },
+    {
+      "w": "terceiro.",
+      "spk": "L",
+      "clip": "c4l",
+      "seg": "s2",
+      "fa": 6.14,
+      "fb": 6.74,
+      "a": 19.18166666666667,
+      "b": 19.781666666666666,
+      "size": 104,
+      "baseline": 1553,
+      "box": [
+        305.5,
+        1459,
+        774.5,
+        1565
+      ],
+      "from": 460,
+      "to": 477
+    }
+  ],
+  "cover": {
+    "src": "r1/work/static/s1.mp4",
+    "frame": 36,
+    "lines": [
+      [
+        "13º veio",
+        "#F2F4F7"
+      ],
+      [
+        "pela metade?",
+        "#F2C14E"
+      ]
+    ],
+    "size": 108,
+    "plateY": 1290,
+    "width": 866.0,
+    "box": [
+      107.0,
+      1290,
+      973.0,
+      1610
+    ],
+    "textBoxes": [
+      [
+        332.5,
+        1338,
+        747.5,
+        1425
+      ],
+      [
+        157.0,
+        1480,
+        923.0,
+        1589
+      ]
+    ]
+  },
+  "colors": {
+    "J": "#F2C14E",
+    "L": "#9DB4D6"
+  },
+  "bubbles": [],
+  "cross": null,
+  "badge": {
+    "from": 0,
+    "to": 493,
+    "box": [
+      60,
+      1556,
+      160,
+      1656
+    ]
+  },
+  "popsFrames": [
+    99,
+    177,
+    270,
+    378,
+    420,
+    493
+  ],
+  "safeZones": {
+    "textY": [
+      260,
+      1700
+    ],
+    "iconY": [
+      940,
+      1846
+    ],
+    "rightExclusive": 886
+  },
+  "source": {
+    "EDL.json": "e2217de835e399e091d317164f2f56a5ba06bf422fd39c44914ecf6fc4ca2aa8",
+    "2026-12-lino-hibrido/r1/src/talk-words.json": "8f5195395ad7fe02625e3050718bb04bf52ac41bda2d467f5b6cdff80e26a7c6",
+    "2026-12-lino-hibrido/script.md": "6e512e7357c683eae82050b606c4e36ecfe0b411aac2a303e4967e48df7bdb6c",
+    "2026-12-lino-hibrido/assembly.md": "66ce4814a9a08fd3b529db3152262558232947eafb3908c59c2a35bd33b39a18"
+  }
+}

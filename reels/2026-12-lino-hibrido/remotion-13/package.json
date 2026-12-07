@@ -1,0 +1,24 @@
+{
+  "name": "reel13o3d-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "reel-13o-lino3d r3: Remotion composition over the Flow talking clips (requests/2026-11-21-reel-13o-lino3d-remotion.md in the Vision vault)",
+  "scripts": {
+    "studio": "npx remotion studio",
+    "browser": "npx remotion browser ensure",
+    "render": "npx remotion render reel13o3d-r3 ../work/r3/video.mp4 --muted",
+    "render-base": "npx remotion render reel13o3d-r3-base ../work/r3/base.mp4 --muted",
+    "cover": "npx remotion still cover-r3 ../out/cover-r3.jpg --image-format=jpeg --jpeg-quality=92",
+    "still": "npx remotion still"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.545",
+    "remotion": "4.0.545",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "7.0.2"
+  }
+}
