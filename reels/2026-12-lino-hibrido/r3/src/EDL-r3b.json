@@ -1,0 +1,497 @@
+{
+ "about": "EDL of the lino-scenes remount (r3), written by scratch/lino-scenes/tools/make_edl_r3.py from /Users/valmirjunior/dev/vision/scratch/lino-13-50s/build/EDL-50s-v2.json. Frames 0 to 252, S2, END, audio, narration (brian from Reel frame 177), overlays and sound as EDL-50s-v2.json; the middle uses the silent bank scenes s01-t1 (b01), s02-t1 (b02), s03-t1 (b03), s04-t1 (b04f, newspaper blurred) at rate 1.0, muted, and the i02 notepad insert (cut A page 0.0 to 3.5 s, cut B page frames 250 to 383, then 383 held 10 frames: the minus line with \"dois mil menos\", \"= 1.000\" complete at Reel frame 1043).",
+ "fps": 24,
+ "durationInFrames": 1425,
+ "picture": [
+  {
+   "name": "S1a",
+   "src": "s1",
+   "srcIn": 13,
+   "srcOut": 111,
+   "start": 0,
+   "dur": 98,
+   "people": true,
+   "zoomOut": {
+    "from": 92,
+    "to": 97,
+    "s0": 1.0,
+    "s1": 1.15,
+    "origin": "the tablet centre in Seu Lino's lap, measured on s1 source frame 110"
+   }
+  },
+  {
+   "name": "Ta",
+   "src": "t",
+   "srcIn": 5,
+   "srcOut": 58,
+   "start": 98,
+   "dur": 53,
+   "people": false,
+   "zoomIn": {
+    "frames": 6,
+    "s0": 1.08,
+    "s1": 1.0,
+    "origin": [
+     540,
+     1020
+    ]
+   }
+  },
+  {
+   "name": "S1b",
+   "src": "s1",
+   "srcIn": 164,
+   "srcOut": 188,
+   "start": 151,
+   "dur": 24,
+   "people": true,
+   "zoomIn": {
+    "frames": 6,
+    "s0": 1.06,
+    "s1": 1.0,
+    "origin": [
+     540,
+     960
+    ]
+   },
+   "zoomOut": {
+    "from": 169,
+    "to": 174,
+    "s0": 1.0,
+    "s1": 1.15,
+    "origin": "the raised tablet centre, measured on s1 source frame 187"
+   }
+  },
+  {
+   "name": "Tb",
+   "src": "t",
+   "srcIn": 58,
+   "srcOut": 127,
+   "start": 175,
+   "dur": 77,
+   "people": false,
+   "zoomIn": {
+    "frames": 6,
+    "s0": 1.08,
+    "s1": 1.0,
+    "origin": [
+     540,
+     1020
+    ]
+   }
+  },
+  {
+   "name": "B01",
+   "src": "b01",
+   "srcIn": 24,
+   "srcOut": 168,
+   "start": 252,
+   "dur": 144,
+   "people": true,
+   "rate": 1.0
+  },
+  {
+   "name": "Tc",
+   "src": "t",
+   "srcIn": 127,
+   "srcOut": 240,
+   "start": 396,
+   "dur": 113,
+   "people": false,
+   "zoomIn": {
+    "frames": 6,
+    "s0": 1.08,
+    "s1": 1.0,
+    "origin": [
+     540,
+     1020
+    ]
+   }
+  },
+  {
+   "name": "B02",
+   "src": "b02",
+   "srcIn": 29,
+   "srcOut": 192,
+   "start": 509,
+   "dur": 163,
+   "people": true,
+   "rate": 1.0
+  },
+  {
+   "name": "I02a",
+   "src": "i02",
+   "srcIn": 0,
+   "srcOut": 84,
+   "start": 672,
+   "dur": 84,
+   "people": false,
+   "rate": 1.0
+  },
+  {
+   "name": "B03",
+   "src": "b03",
+   "srcIn": 36,
+   "srcOut": 192,
+   "start": 756,
+   "dur": 156,
+   "people": true,
+   "rate": 1.0
+  },
+  {
+   "name": "I02b",
+   "src": "i02",
+   "srcIn": 250,
+   "srcOut": 384,
+   "start": 912,
+   "dur": 144,
+   "people": false,
+   "rate": 1.0
+  },
+  {
+   "name": "B04",
+   "src": "b04f",
+   "srcIn": 63,
+   "srcOut": 192,
+   "start": 1056,
+   "dur": 129,
+   "people": true,
+   "rate": 1.0
+  },
+  {
+   "name": "S2",
+   "src": "s2c",
+   "srcIn": 12,
+   "srcOut": 180,
+   "start": 1185,
+   "dur": 168,
+   "people": true,
+   "zoomIn": {
+    "frames": 6,
+    "s0": 1.06,
+    "s1": 1.0,
+    "origin": [
+     540,
+     960
+    ]
+   }
+  },
+  {
+   "name": "END",
+   "src": "endcard",
+   "start": 1353,
+   "dur": 72,
+   "people": false
+  }
+ ],
+ "audio": [
+  {
+   "clip": "clips/s1.mp4",
+   "fileIn": 13,
+   "fileOut": 188,
+   "start": 0
+  },
+  {
+   "clip": "clips/s2.mp4",
+   "fileIn": 12,
+   "fileOut": 180,
+   "start": 1185
+  }
+ ],
+ "narration": {
+  "file": "r2/tts/narr-brian-brian-eleven-v4.mp3",
+  "words": "r2/src/narr-words-v2.json",
+  "pieces": [
+   {
+    "id": "narr-1",
+    "lines": [
+     "n1",
+     "n2",
+     "n3",
+     "n4",
+     "n5",
+     "n6",
+     "n7",
+     "n8",
+     "n9"
+    ],
+    "fileIn": 0.0,
+    "fileOut": 42.0,
+    "start": 177
+   }
+  ]
+ },
+ "overlays": {
+  "hook": {
+   "from": 0,
+   "to": 57,
+   "noEnter": true,
+   "lines": [
+    [
+     "13º veio",
+     "#F2F4F7"
+    ],
+    [
+     "pela metade?",
+     "#F2C14E"
+    ]
+   ],
+   "size": 96,
+   "box": [
+    60,
+    268,
+    1020,
+    510
+   ]
+  },
+  "cards": [
+   {
+    "id": "A",
+    "big": "1ª PARCELA: ATÉ 30/11",
+    "small": "adiantamento · Lei 4.749/1965, art. 2º",
+    "from": 99,
+    "to": 164
+   },
+   {
+    "id": "B",
+    "big": "MAS O RESTO: ATÉ 20/12",
+    "small": "Lei 4.749/1965, art. 1º",
+    "from": 177,
+    "to": 366
+   },
+   {
+    "id": "C",
+    "lines": [
+     "O RESTO, COMPENSADO",
+     "O ADIANTAMENTO"
+    ],
+    "small": "Lei 4.749/1965, art. 1º",
+    "from": 369,
+    "to": 510
+   },
+   {
+    "id": "E1",
+    "lines": [
+     [
+      "EXEMPLO",
+      "#F2C14E",
+      64,
+      276
+     ],
+     [
+      "SALÁRIO FIXO: R$ 2.000",
+      "#F2F4F7",
+      52,
+      360
+     ],
+     [
+      "12 meses no mesmo emprego",
+      "#F2F4F7",
+      34,
+      446
+     ]
+    ],
+    "box": [
+     60,
+     268,
+     1020,
+     530
+    ],
+    "from": 511,
+    "to": 666
+   },
+   {
+    "id": "E2",
+    "lines": [
+     [
+      "13º: R$ 2.000",
+      "#F2C14E",
+      64,
+      276
+     ],
+     [
+      "1/12 por mês de serviço",
+      "#F2F4F7",
+      52,
+      360
+     ],
+     [
+      "Lei 4.090/1962, art. 1º, § 1º",
+      "#F2F4F7",
+      34,
+      446
+     ]
+    ],
+    "box": [
+     60,
+     268,
+     1020,
+     530
+    ],
+    "from": 667,
+    "to": 753
+   },
+   {
+    "id": "E3",
+    "lines": [
+     [
+      "1ª PARCELA: R$ 1.000",
+      "#F2C14E",
+      64,
+      276
+     ],
+     [
+      "regra geral: metade do salário",
+      "#F2F4F7",
+      52,
+      360
+     ],
+     [
+      "Lei 4.749/1965, art. 2º",
+      "#F2F4F7",
+      34,
+      446
+     ]
+    ],
+    "box": [
+     60,
+     268,
+     1020,
+     530
+    ],
+    "from": 754,
+    "to": 911
+   },
+   {
+    "id": "E4",
+    "lines": [
+     [
+      "RESTO: R$ 2.000 − R$ 1.000",
+      "#F2C14E",
+      64,
+      276
+     ],
+     [
+      "= R$ 1.000, valor bruto",
+      "#F2F4F7",
+      52,
+      360
+     ],
+     [
+      "Lei 4.749/1965, art. 1º",
+      "#F2F4F7",
+      34,
+      446
+     ]
+    ],
+    "box": [
+     60,
+     268,
+     1020,
+     530
+    ],
+    "from": 912,
+    "to": 1100
+   },
+   {
+    "id": "E5",
+    "lines": [
+     [
+      "O 13º TAMBÉM TEM",
+      "#F2C14E",
+      64,
+      276
+     ],
+     [
+      "DESCONTO DE INSS",
+      "#F2C14E",
+      64,
+      352
+     ],
+     [
+      "STF, Súmula 688",
+      "#F2F4F7",
+      34,
+      446
+     ]
+    ],
+    "box": [
+     60,
+     268,
+     1020,
+     530
+    ],
+    "from": 1101,
+    "to": 1184
+   },
+   {
+    "id": "D",
+    "big": "CONFIRA O CONTRACHEQUE",
+    "small": "a data e o valor",
+    "from": 1238,
+    "to": 1277
+   }
+  ],
+  "ask": {
+   "from": 1280,
+   "to": 1352,
+   "lines": [
+    [
+     "Mande para quem",
+     "#F2F4F7"
+    ],
+    [
+     "recebe o 13º",
+     "#F2C14E"
+    ]
+   ],
+   "size": 88,
+   "box": [
+    60,
+    268,
+    1020,
+    510
+   ]
+  },
+  "badge": {
+   "from": 0,
+   "to": 1352
+  },
+  "endcard": {
+   "from": 1353,
+   "to": 1424
+  }
+ },
+ "sound": {
+  "bed": {
+   "from_s": 0.0,
+   "to_s": 59.375,
+   "margin_db": 14.0,
+   "boost_db": 4.0,
+   "boost": [],
+   "fade_s": 0.3
+  },
+  "typing": [
+   [
+    4.225,
+    4.675
+   ],
+   [
+    7.292,
+    7.825
+   ],
+   [
+    15.475,
+    15.975
+   ]
+  ],
+  "check": [
+   4.875
+  ],
+  "whoosh": [
+   4.04,
+   7.25,
+   15.25
+  ]
+ }
+}
