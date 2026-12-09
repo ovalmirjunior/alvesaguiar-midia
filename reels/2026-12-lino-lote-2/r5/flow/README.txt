@@ -1,0 +1,5 @@
+r5/flow/sK.txt = the fenced prompt of shot sK in r5/shots.md (sha256 4bbdee5c22ca226e5f9116825285d1ff4f365284c7622dae14210ce9d9dcdbf0), byte for byte, K = 1 to 5. Five new clips, one speaker each: s1 João, s2 João, s3 Seu Lino alone, s4 Seu Lino, s5 João to the camera.
+Each prompt already holds the FRAME paragraph before SHOT and the sentence "Hands never cross the space in front of another character; gestures stay close to the speaker's own body." (in the HANDS AND PEOPLE paragraph). Nothing has to be inserted or appended.
+Flow: project "nov. 09 - 21:56", Omni 1.2 Flash, video, 9:16, 720p, 8 s, x1 (24 credits). Ingredients: the reference image plus Seu Lino and João; for s3 the reference image plus Seu Lino only. Paragraphs may be joined by one space, as in the R4 takes.
+Cost: 5 x 24 = 120 credits before any second take. The brief records 68 credits left (First, 2026-11-29). No agent makes a Flow call; the OP makes the clips.
+Lengths: s1 7375, s2 7198, s3 6825, s4 7187, s5 7058 characters. Not checked: whether Flow accepts this length.

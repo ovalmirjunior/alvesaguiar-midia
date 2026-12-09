@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<script type="importmap">{"imports":{"three":"/kit/vendor/three-0.169.0/build/three.module.js","three/addons/":"/kit/vendor/three-0.169.0/examples/jsm/","kit/":"/kit/v2/"}}</script>
+<link rel="stylesheet" href="/kit/v2/kit.css">
+</head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+import { createStage } from 'kit/core/stage.js';
+import { installKit } from 'kit/core/cover.js';
+import { createNotepad } from 'kit/parts/notepad.js';
+
+window.READY = false;
+const DUR = 197 / 24;
+const stage = await createStage({ cues: { segments: [], end_t: DUR, dur: DUR }, mat: { x0: 2.0, x1: 15.2, z0: -5.6, z1: 3.6 }, pad: { color: '#262830', specular: .3 }, wood: { repeat: 9 }, lens: 28, keyGain: .60, keyAngle: .36 });
+const pad = createNotepad(stage, { home: { x: 13.30, z: 1.20 }, penRest: { x: 12.10, z: 1.30, yaw: .06 }, lines: ['Entrega', 'Equivalente', 'Cancelar'] });
+
+stage.lights.addSpot({ pos: [14.75, 5, 3.25], target: [13.30, 0, 1.00], color: '#FFD2A0', intensity: 1.2, angle: .5, penumbra: .9 }); stage.lights.gobo(5);
+
+const A = stage.shot(13.32, 0.92, 8.0, 36, { fov: 28, yaw: -2 });
+stage.camKey(0, A, { cut: true });
+stage.creep(0, DUR, { dR: -.5, dyaw: 1 });
+stage.focusKey(0, [13.30, .09, 0.85], { tr: 0 });
+
+function pose(t) {
+  pad.write(t, 0, .25, 1.20); pad.write(t, 1, 2.65, 1.30); pad.write(t, 2, 5.00, 1.10);
+  pad.pen(t, { lift: [-.17, .42], rest: [6.10, .30] });
+}
+installKit(stage);
+window.DUR = stage.cues.DUR; window.setT = t => stage.frame(t, pose); window.INFO = stage.info();
+window.TIMES = [0, .25, 1.45, 2.65, 3.95, 5.00, 6.10, 6.40, 196/24];
+window.setT(0); window.READY = true;
+</script></body></html>
