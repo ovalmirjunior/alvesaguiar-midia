@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<script type="importmap">{"imports":{"three":"/kit/vendor/three-0.169.0/build/three.module.js","three/addons/":"/kit/vendor/three-0.169.0/examples/jsm/","kit/":"/kit/v2/"}}</script>
+<link rel="stylesheet" href="/kit/v2/kit.css">
+</head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+import { createStage } from 'kit/core/stage.js';
+import { installKit } from 'kit/core/cover.js';
+import { createPhone } from 'kit/parts/phone.js';
+import { sm } from 'kit/core/timing.js';
+import { glassI05 } from './glass-i05.js';
+
+window.READY = false;
+const DUR = 170 / 24;
+const stage = await createStage({ cues: { segments: [], end_t: DUR, dur: DUR }, mat: { x0: -10, x1: 10, z0: -10, z1: 10 }, pad: { color: '#262830', specular: .3 }, wood: { repeat: 9 }, lens: 28, keyGain: .60, keyAngle: .36 });
+const phone = createPhone(stage, { home: { x: 0, z: 0 }, ry: .025, ramp: 'tijolo', draw: glassI05 });
+stage.lights.addSpot({ pos: [1.75, 5, 2.25], target: [0, 0, 0], color: '#FFD2A0', intensity: 1.2, angle: .5, penumbra: .9 });
+stage.lights.gobo(5);
+stage.camKey(0, stage.shot(.16, .35, 8.8, 8, { fov: 28, yaw: -2 }), { cut: true });
+stage.creep(0, DUR, { dR: -.25, dyaw: 1 });
+stage.focusKey(0, [0, .15, 0], { tr: 0 });
+function pose(t) {
+  phone.power(t, [{ on: -1, d: .2 }]);
+  phone.flash(t, 1.98);
+  const chk = sm((t - 0.60) / .25), kb = sm((t - 2.08) / .35);
+  phone.screen.upd([chk, kb].join('|'), { chk, kb });
+}
+installKit(stage);
+window.DUR = DUR; window.setT = t => stage.frame(t, pose); window.INFO = stage.info();
+window.TIMES = [0, 0.60, 0.85, 1.98, 2.08, 2.23, 2.43, 169/24];
+window.setT(0); window.READY = true;
+</script></body></html>
