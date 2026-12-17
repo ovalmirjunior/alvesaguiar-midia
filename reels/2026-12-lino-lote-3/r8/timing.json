@@ -1,0 +1,578 @@
+{
+ "reel": "lino-r8",
+ "fps": 24,
+ "audio": {
+  "file": "/Users/valmirjunior/dev/alvesaguiar-midia/reels/2026-12-lino-lote-3/r8/tts/narr-brian-r8-brian-eleven-v4.mp3",
+  "sha256": "67d82076a0ca433710671e08bdc5a98db8c23efb0e9f234cb7a74169223badcc"
+ },
+ "source": {
+  "whisper": "/Users/valmirjunior/dev/vision/scratch/lino-r8/gates/narr/whisper.json",
+  "whisper_sha256": "c265683a47b36c4ca526f9eb72434b13bcaac3e46a0b29615790d97cbf9c1d80",
+  "script": "/Users/valmirjunior/dev/alvesaguiar-midia/reels/2026-12-lino-lote-3/r8/script-v2.md",
+  "script_sha256": "601dae1c08e8a36769c283baab6aa1086c8790d5e779880422ab48f6db974d81",
+  "tool": "scratch/lino-r8/tools/whisper_words.py (faster-whisper large-v3-turbo, local, language pt)"
+ },
+ "word_text_differs_from_whisper": [
+  {
+   "index": 57,
+   "script": "Fotografe",
+   "whisper": "Fotógrafo"
+  }
+ ],
+ "turn": {
+  "line": "j1",
+  "start": 6.54,
+  "before_10s": true
+ },
+ "lines": [
+  {
+   "id": "h",
+   "voice": "narrator as João",
+   "text": "Riscaram meu carro aqui dentro. Quem paga isso?",
+   "start": 0.0,
+   "end": 2.72,
+   "words": [
+    {
+     "w": "Riscaram",
+     "s": 0.0,
+     "e": 0.46,
+     "p": 0.929
+    },
+    {
+     "w": "meu",
+     "s": 0.46,
+     "e": 0.66,
+     "p": 0.878
+    },
+    {
+     "w": "carro",
+     "s": 0.66,
+     "e": 0.94,
+     "p": 1.0
+    },
+    {
+     "w": "aqui",
+     "s": 0.94,
+     "e": 1.14,
+     "p": 1.0
+    },
+    {
+     "w": "dentro.",
+     "s": 1.14,
+     "e": 1.54,
+     "p": 1.0
+    },
+    {
+     "w": "Quem",
+     "s": 1.8,
+     "e": 2.08,
+     "p": 0.999
+    },
+    {
+     "w": "paga",
+     "s": 2.08,
+     "e": 2.38,
+     "p": 1.0
+    },
+    {
+     "w": "isso?",
+     "s": 2.38,
+     "e": 2.72,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": "a1",
+   "voice": "narrator as the attendant (off-screen)",
+   "text": "A placa avisa: a loja não se responsabiliza.",
+   "start": 2.98,
+   "end": 6.14,
+   "words": [
+    {
+     "w": "A",
+     "s": 2.98,
+     "e": 3.34,
+     "p": 1.0
+    },
+    {
+     "w": "placa",
+     "s": 3.34,
+     "e": 3.6,
+     "p": 1.0
+    },
+    {
+     "w": "avisa:",
+     "s": 3.6,
+     "e": 4.02,
+     "p": 0.996
+    },
+    {
+     "w": "a",
+     "s": 4.22,
+     "e": 4.48,
+     "p": 1.0
+    },
+    {
+     "w": "loja",
+     "s": 4.48,
+     "e": 4.8,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "s": 4.8,
+     "e": 5.1,
+     "p": 1.0
+    },
+    {
+     "w": "se",
+     "s": 5.1,
+     "e": 5.28,
+     "p": 1.0
+    },
+    {
+     "w": "responsabiliza.",
+     "s": 5.28,
+     "e": 6.14,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": "j1",
+   "voice": "narrator as João (the turn)",
+   "text": "Responde, sim. Essa placa não livra a loja.",
+   "start": 6.54,
+   "end": 9.54,
+   "words": [
+    {
+     "w": "Responde,",
+     "s": 6.54,
+     "e": 7.12,
+     "p": 1.0
+    },
+    {
+     "w": "sim.",
+     "s": 7.28,
+     "e": 7.44,
+     "p": 0.998
+    },
+    {
+     "w": "Essa",
+     "s": 7.84,
+     "e": 8.14,
+     "p": 0.999
+    },
+    {
+     "w": "placa",
+     "s": 8.14,
+     "e": 8.52,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "s": 8.52,
+     "e": 8.76,
+     "p": 1.0
+    },
+    {
+     "w": "livra",
+     "s": 8.76,
+     "e": 9.14,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "s": 9.14,
+     "e": 9.24,
+     "p": 1.0
+    },
+    {
+     "w": "loja.",
+     "s": 9.24,
+     "e": 9.54,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "voice": "narrator as the attendant (off-screen)",
+   "text": "Quem te disse isso?",
+   "start": 9.74,
+   "end": 10.72,
+   "words": [
+    {
+     "w": "Quem",
+     "s": 9.74,
+     "e": 10.02,
+     "p": 1.0
+    },
+    {
+     "w": "te",
+     "s": 10.02,
+     "e": 10.14,
+     "p": 1.0
+    },
+    {
+     "w": "disse",
+     "s": 10.14,
+     "e": 10.38,
+     "p": 1.0
+    },
+    {
+     "w": "isso?",
+     "s": 10.38,
+     "e": 10.72,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": "j2",
+   "voice": "narrator as João",
+   "text": "Seu Lino.",
+   "start": 11.08,
+   "end": 11.6,
+   "words": [
+    {
+     "w": "Seu",
+     "s": 11.08,
+     "e": 11.36,
+     "p": 0.844
+    },
+    {
+     "w": "Lino.",
+     "s": 11.36,
+     "e": 11.6,
+     "p": 0.986
+    }
+   ]
+  },
+  {
+   "id": "n1",
+   "voice": "narrator",
+   "text": "Seu Lino explica: a loja responde pelo dano ou furto do carro do cliente no estacionamento dela.",
+   "start": 12.02,
+   "end": 17.74,
+   "words": [
+    {
+     "w": "Seu",
+     "s": 12.02,
+     "e": 12.36,
+     "p": 0.999
+    },
+    {
+     "w": "Lino",
+     "s": 12.36,
+     "e": 12.5,
+     "p": 1.0
+    },
+    {
+     "w": "explica:",
+     "s": 12.5,
+     "e": 13.0,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "s": 13.24,
+     "e": 13.6,
+     "p": 1.0
+    },
+    {
+     "w": "loja",
+     "s": 13.6,
+     "e": 13.94,
+     "p": 1.0
+    },
+    {
+     "w": "responde",
+     "s": 13.94,
+     "e": 14.44,
+     "p": 1.0
+    },
+    {
+     "w": "pelo",
+     "s": 14.44,
+     "e": 14.66,
+     "p": 1.0
+    },
+    {
+     "w": "dano",
+     "s": 14.66,
+     "e": 15.08,
+     "p": 0.999
+    },
+    {
+     "w": "ou",
+     "s": 15.08,
+     "e": 15.3,
+     "p": 1.0
+    },
+    {
+     "w": "furto",
+     "s": 15.3,
+     "e": 15.76,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "s": 15.76,
+     "e": 15.9,
+     "p": 1.0
+    },
+    {
+     "w": "carro",
+     "s": 15.9,
+     "e": 16.12,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "s": 16.12,
+     "e": 16.26,
+     "p": 1.0
+    },
+    {
+     "w": "cliente",
+     "s": 16.26,
+     "e": 16.7,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "s": 16.7,
+     "e": 16.84,
+     "p": 1.0
+    },
+    {
+     "w": "estacionamento",
+     "s": 16.84,
+     "e": 17.44,
+     "p": 1.0
+    },
+    {
+     "w": "dela.",
+     "s": 17.44,
+     "e": 17.74,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "voice": "narrator",
+   "text": "Placa na parede não muda a lei.",
+   "start": 18.2,
+   "end": 20.0,
+   "words": [
+    {
+     "w": "Placa",
+     "s": 18.2,
+     "e": 18.6,
+     "p": 0.999
+    },
+    {
+     "w": "na",
+     "s": 18.6,
+     "e": 18.72,
+     "p": 1.0
+    },
+    {
+     "w": "parede",
+     "s": 18.72,
+     "e": 19.12,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "s": 19.12,
+     "e": 19.42,
+     "p": 1.0
+    },
+    {
+     "w": "muda",
+     "s": 19.42,
+     "e": 19.74,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "s": 19.74,
+     "e": 19.82,
+     "p": 1.0
+    },
+    {
+     "w": "lei.",
+     "s": 19.82,
+     "e": 20.0,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "voice": "narrator",
+   "text": "Aconteceu com você? Fotografe o carro, guarde o ticket e avise o gerente na hora.",
+   "start": 20.4,
+   "end": 25.54,
+   "words": [
+    {
+     "w": "Aconteceu",
+     "s": 20.4,
+     "e": 20.88,
+     "p": 0.999
+    },
+    {
+     "w": "com",
+     "s": 20.88,
+     "e": 21.0,
+     "p": 1.0
+    },
+    {
+     "w": "você?",
+     "s": 21.0,
+     "e": 21.28,
+     "p": 1.0
+    },
+    {
+     "w": "Fotografe",
+     "s": 21.8,
+     "e": 22.4,
+     "p": 0.852
+    },
+    {
+     "w": "o",
+     "s": 22.4,
+     "e": 22.56,
+     "p": 0.44
+    },
+    {
+     "w": "carro,",
+     "s": 22.56,
+     "e": 22.84,
+     "p": 0.997
+    },
+    {
+     "w": "guarde",
+     "s": 23.16,
+     "e": 23.46,
+     "p": 0.941
+    },
+    {
+     "w": "o",
+     "s": 23.46,
+     "e": 23.58,
+     "p": 1.0
+    },
+    {
+     "w": "ticket",
+     "s": 23.58,
+     "e": 23.86,
+     "p": 0.991
+    },
+    {
+     "w": "e",
+     "s": 23.86,
+     "e": 24.18,
+     "p": 0.999
+    },
+    {
+     "w": "avise",
+     "s": 24.18,
+     "e": 24.58,
+     "p": 0.995
+    },
+    {
+     "w": "o",
+     "s": 24.58,
+     "e": 24.68,
+     "p": 0.999
+    },
+    {
+     "w": "gerente",
+     "s": 24.68,
+     "e": 25.02,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "s": 25.02,
+     "e": 25.24,
+     "p": 1.0
+    },
+    {
+     "w": "hora.",
+     "s": 25.24,
+     "e": 25.54,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "voice": "narrator",
+   "text": "Comente PLACA e receba o guia de uma página.",
+   "start": 26.1,
+   "end": 28.58,
+   "words": [
+    {
+     "w": "Comente",
+     "s": 26.1,
+     "e": 26.52,
+     "p": 1.0
+    },
+    {
+     "w": "PLACA",
+     "s": 26.52,
+     "e": 27.0,
+     "p": 0.995
+    },
+    {
+     "w": "e",
+     "s": 27.0,
+     "e": 27.22,
+     "p": 1.0
+    },
+    {
+     "w": "receba",
+     "s": 27.22,
+     "e": 27.62,
+     "p": 0.986
+    },
+    {
+     "w": "o",
+     "s": 27.62,
+     "e": 27.74,
+     "p": 1.0
+    },
+    {
+     "w": "guia",
+     "s": 27.74,
+     "e": 27.94,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "s": 27.94,
+     "e": 28.06,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "s": 28.06,
+     "e": 28.22,
+     "p": 1.0
+    },
+    {
+     "w": "página.",
+     "s": 28.22,
+     "e": 28.58,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}
