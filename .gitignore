@@ -1,0 +1,22 @@
+# Rule (2026-12-17): git holds the publish folder (instagram/) and the text sources of a Reel.
+# The takes, renders, TTS and WAV files of a Reel stay on the Mac.
+# Only media extensions are listed, so a text source in any folder stays visible to git.
+# Files that git already tracks stay tracked.
+/reels/**/*.mp4
+/reels/**/*.mov
+/reels/**/*.m4v
+/reels/**/*.webm
+/reels/**/*.wav
+/reels/**/*.mp3
+/reels/**/*.m4a
+/reels/**/*.aac
+/reels/**/*.png
+/reels/**/*.jpg
+/reels/**/*.jpeg
+/reels/**/*.webp
+
+# A folder with a name such as x.mp4 stays open, so its text sources stay visible.
+!/reels/**/
+
+# The desk kit is versioned in full.
+!/reels/kit/**
