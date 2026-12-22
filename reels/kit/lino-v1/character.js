@@ -131,7 +131,7 @@ function glasses(add, head) {
 function makeHand(add, body, nailG, h) {
   const g = new THREE.Group(); g.matrixAutoUpdate = false; body.add(g); const mesh = add(g, new THREE.BufferGeometry(), 'SKIN HAND'), nails = [], I = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9], J = I.map(() => new THREE.Vector4()), Jd = I.map(() => V3(0, 0, 0)), Ju = I.map(() => V3(0, 0, 0)), Jk = I.map(() => 1);
   Object.assign(mesh.userData.main.uniforms, { uJ: U(J), uJd: U(Jd), uJu: U(Ju), uJk: U(Jk) });
-  for (let i = 0; i < 5; i++) { const n = add(g, nailG, 'NAIL', { c: [0.62, 0.385, 0.285] }); n.matrixAutoUpdate = false; nails.push(n); }
+  for (let i = 0; i < 5; i++) { const n = add(g, nailG, 'NAIL', { c: [0.505, 0.285, 0.205] }); n.matrixAutoUpdate = false; nails.push(n); }
   return { g, set(pose) { const { m, B } = M.handMesh(pose, h); mesh.geometry.dispose(); mesh.geometry = M.toGeo(m);
     B.J.forEach((j, i) => { J[i].set(...j.p, j.r); Jd[i].set(...j.d); Ju[i].set(...j.u); Jk[i] = j.k; });
     B.nails.forEach((n, i) => { const v = a => V3(...a).multiplyScalar(n.e); nails[i].matrix.makeBasis(v(n.s), v(n.d), v(n.u)).setPosition(V3(...n.c)); nails[i].matrixWorldNeedsUpdate = true; }); } };

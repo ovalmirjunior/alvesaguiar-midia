@@ -373,7 +373,7 @@ export function handBones(pose) {
   const t = [[0.24, 0.14, -0.06], ...pose.th], r = THUMB, tb = [0, 1, 2].map(j => bone(t[j], t[j + 1], pose.tu, r[2 * j], r[2 * j + 1], r[2 * j + 2])), e = 1.16;
   tb[2].hz = 0.076 * e; tb[2].pad = r[5]; nailOf(tb[2], tb[2].hz, e);
   const joints = []; fs.forEach(f => [1, 2].forEach(q => joints.push([f.b[q - 1], f.b[q], f.pts[q], f.r[q]]))); [1, 2].forEach(q => joints.push([tb[q - 1], tb[q], t[q], r[2 * q]]));
-  // one record per joint for the skin lines: place, half width, direction, back, and how straight the joint is (a bent joint has no folds)
+  // one record per joint for the skin lines: place, half width, direction, back, and how straight the joint is (1 straight, 0 bent; always 0 for the last joint of the thumb)
   const J = joints.map(([a, b, p, w], i) => { const d = unit(xyz.map(k => a.d[k] + b.d[k])), u = unit(xyz.map(k => a.u[k] + b.u[k])); return { p, r: w, d, u, k: sstep(0.45, 0.98, dot3(a.d, b.d)) * (i === 9 ? 0 : 1) }; });
   return { fs, th: { pts: t, r: [r[0], r[2], r[4], r[6]], b: tb }, nails, J };
 }
@@ -437,7 +437,8 @@ export function handLines(B, x, y, z) {
   for (let i = 0; i < 10; i++) { const j = B.J[i], q = [x - j.p[0], y - j.p[1], z - j.p[2]], r = j.r, l = dot3(q, q); if (l > r * r * 2.9) continue;
     let v = dot3(q, j.d) / r; const w = dot3(q, j.u) / r, a = sstep(0.40, 0.92, w), b = sstep(-0.25, -0.75, w), u2 = Math.sqrt(Math.max(0, l / (r * r) - v * v - w * w)), side = sstep(0.95, 0.35, u2);
     const V = v; v += 0.05 * Math.sin(u2 * 5 + i * 2); const bow = 0.30 * u2 * u2, S = Math.sign(V), av = Math.abs(v) + bow * (Math.abs(V) > 0.10 ? 1 : 0);
-    h -= a * side * mix(0.15, 1, j.k) * (0.0038 * gauss(v, 0.060) + 0.0031 * gauss(av - 0.27, 0.060) + 0.0018 * gauss(av - 0.50, 0.060)); h += 0.0030 * a * gauss(V, 0.55) * side;
+    const bt = i < 9 ? 1 - sstep(0, 0.3, j.k) : 0, s = dot3(q, crs(j.d, j.u)) / r; h += bt * 0.0160 * a * (gauss(s - 0.40, 0.27) + gauss(s + 0.40, 0.27)) * gauss(V, 0.60);
+    h -= a * side * (mix(0.15, 1, j.k) + 1.9 * bt) * (0.0038 * gauss(v, 0.060) + 0.0031 * gauss(av - 0.27, 0.060) + 0.0018 * gauss(av - 0.50, 0.060)); h += 0.0030 * a * gauss(V, 0.55) * side;
     h -= b * mix(0.35, 1, j.k) * (0.0036 * gauss(V - 0.10 + 0.16 * u2 * u2, 0.10) + 0.0012 * gauss(V + 0.13 + 0.10 * u2 * u2, 0.08)); }
   if (z > 0) { let m = 9; const wx = x + 0.012 * Math.sin(y * 13 + 1) + 0.004 * Math.sin(y * 27), wy = y + 0.014 * Math.sin(x * 19); for (const s of VEINS) m = Math.min(m, seg2(wx, wy, s[0], s[1], s[2], s[3])); h += 0.0054 * gauss(m, 0.029) * sstep(0.02, 0.09, z) * sstep(0.74, 0.62, y); }
   else { let m = 9; const wx = x + 0.010 * Math.sin(y * 11), wy = y + 0.010 * Math.sin(x * 13); for (const s of PALM) m = Math.min(m, seg2(wx, wy, s[0], s[1], s[2], s[3])); h -= 0.0042 * gauss(m, 0.018) * sstep(-0.04, -0.12, z) * sstep(-0.31, -0.27, z) * sstep(0.0, 0.22, y); }

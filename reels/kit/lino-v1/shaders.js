@@ -196,17 +196,19 @@ float vein(vec3 p){ if (p.z < .02 || p.y > .76) return 0.; vec2 q = p.xy + vec2(
 float crease(vec3 p){ float h = 0.; for (int i = 0; i < 10; i++) { vec3 q = p - uJ[i].xyz; float r = uJ[i].w, l = dot(q, q); if (l > r * r * 2.9) continue;
     float V = dot(q, uJd[i]) / r, w = dot(q, uJu[i]) / r, a = smoothstep(.40, .92, w), b = smoothstep(-.25, -.75, w), u2 = sqrt(max(0., l / (r * r) - V * V - w * w)), sd = smoothstep(.95, .35, u2), br = .45 + .9 * vn(p * 21. + float(i) * 5.);
     float v = V + .05 * sin(u2 * 5. + float(i) * 2.) + .10 * (vn(p * 15. + 3.) - .5), av = abs(v) + .30 * u2 * u2 * step(.10, abs(V));
-    h -= a * sd * br * mix(.15, 1., uJk[i]) * (.0038 * gs(v, .060) + .0031 * gs(av - .27, .060) + .0018 * gs(av - .50, .060)); h += .0030 * a * gs(V, .55) * sd;
+    float bt = i < 9 ? 1. - smoothstep(0., .3, uJk[i]) : 0., s = dot(q, cross(uJd[i], uJu[i])) / r; h += bt * .0160 * a * (gs(s - .40, .27) + gs(s + .40, .27)) * gs(V, .60);
+    h -= a * sd * br * (mix(.15, 1., uJk[i]) + 1.9 * bt) * (.0038 * gs(v, .060) + .0031 * gs(av - .27, .060) + .0018 * gs(av - .50, .060)); h += .0030 * a * gs(V, .55) * sd;
     h -= b * mix(.35, 1., uJk[i]) * br * (.0036 * gs(V - .10 + .16 * u2 * u2, .10) + .0012 * gs(V + .13 + .10 * u2 * u2, .08)); }
   if (p.z < -.04) h -= .0042 * gs(palmM(p.xy + vec2(.010 * sin(p.y * 11.), .010 * sin(p.x * 13.))), .018) * smoothstep(-.04, -.12, p.z) * smoothstep(-.31, -.27, p.z) * smoothstep(0., .22, p.y);
   return h; }
 // thin dry skin: a net of very fine lines on the back, and a soft grain everywhere
 float skinH(vec3 p){ float bk = smoothstep(-.02, .08, p.z); vec3 b = bend(p); float n1 = abs(vn(b * vec3(13., 30., 13.)) - .5), n2 = abs(vn(b * vec3(30., 12., 22.) + 9.) - .5);
   return crease(p) + .0054 * vein(p) - .0010 * bk * (gs(n1, .07) + .7 * gs(n2, .07)) + .002 * (vn(RT * p * 16.) - .5) + .0012 * (vn(RT * p * 52.) - .5) + .002 * (vn(p * vec3(12., 5., 8.)) - .5); }
-vec3 skinC(vec3 p){ vec3 b = bend(p), c = vec3(.615, .360, .255); float m = fbm(b * 4.); c *= .88 + .26 * m; float kn = 0., cr = 0.; for (int i = 0; i < 9; i++) { vec3 q = p - uJ[i].xyz; float r = uJ[i].w; kn += exp(-dot(q, q) / (r * r * .95)); cr += exp(-dot(q, q) / (r * r)) * (gs(dot(q, uJd[i]) / r, .09) + .6 * gs(abs(dot(q, uJd[i])) / r - .29, .08)) * smoothstep(.2, .7, abs(dot(q, uJu[i]) / r)) * uJk[i]; }
+vec3 skinC(vec3 p){ vec3 b = bend(p), c = vec3(.615, .360, .255); float m = fbm(b * 4.); c *= .88 + .26 * m; float kn = 0., cr = 0.; for (int i = 0; i < 9; i++) { vec3 q = p - uJ[i].xyz; float r = uJ[i].w; kn += exp(-dot(q, q) / (r * r * .95)); cr += exp(-dot(q, q) / (r * r)) * (gs(dot(q, uJd[i]) / r, .09) + .6 * gs(abs(dot(q, uJd[i])) / r - .29, .08)) * smoothstep(.2, .7, abs(dot(q, uJu[i]) / r)) * max(uJk[i], 1.0 * (1. - smoothstep(0., .3, uJk[i]))); }
   float bk = smoothstep(-.05, .05, p.z); kn += .8 * smoothstep(.16, .0, abs(p.y - .82)) * smoothstep(-.02, .10, p.z);
   c = mix(c, vec3(.62, .245, .175), clamp(.22 * smoothstep(.9, 1.7, p.y) + .28 * kn + .25 * smoothstep(.45, .62, fbm(b * 5. + 4.)), 0., .55));
   c *= 1. - vec3(.15, .24, .27) * min(cr, 1.);                                               // the folds are a little darker and redder
+  for (int i = 0; i < 9; i++) { vec3 q = p - uJ[i].xyz; float r = uJ[i].w, bt = 1. - smoothstep(0., .3, uJk[i]); if (bt <= 0. || dot(q, q) > r * r * 2.) continue; float s = dot(q, cross(uJd[i], uJu[i])) / r, V = dot(q, uJd[i]) / r, w = smoothstep(.3, .9, dot(q, uJu[i]) / r); c *= 1. - bt * w * vec3(.06, .085, .09) * gs(V, .75) * (1. - .75 * (gs(s - .42, .24) + gs(s + .42, .24)) * gs(V, .40)); }
   c = mix(c, c * vec3(.72, .86, .98), .50 * vein(p));                                        // veins: cooler, seen through thin skin
   float s = dots(b * 4. + 3., .46); c = mix(c, c * vec3(.68, .50, .40), .46 * s * bk); float s2 = dots(b * 7.5 + 11., .22) * smoothstep(1.0, .55, p.y); c = mix(c, c * vec3(.66, .48, .38), .42 * s2 * bk);      // age spots
   float f = dots(b * 13., .3); return mix(c, c * vec3(.75, .55, .46), .35 * f * bk); }
@@ -306,7 +308,7 @@ void main(){
     vec3 Rf = reflect(-V, N); float F = .03 + .5 * pow(1. - max(dot(N, V), 0.), 5.); em = envRefl(Rf) * F * 2.3 * mix(.25, 1., smoothstep(.02, .14, tu - th)); em += vec3(1., .9, .75) * .35 * gs(th - tl - .035, .022) * al;     // tear line
   #endif
   #ifdef NAIL
-    kd = vec3(6., 14., 20.); wrap = vec3(.25, .12, .08); rough = .28; { float ny = vP.y / .078, nx = vP.x / .077; alb = mix(uColor, vec3(.74, .56, .43), .55 * smoothstep(-.50, -.72, ny - .30 * nx * nx)); alb = mix(alb, vec3(.80, .64, .47), smoothstep(.62, .80, ny + .10 * nx * nx)); alb *= .93 + .10 * vn(vec3(vP.x * 150., vP.y * 5., 2.)) + .05 * vn(vP * 40.); ao *= mix(.70, 1., smoothstep(1.02, .86, max(abs(nx), -ny))); }      // root, cut edge and the fine long ridges of an old nail
+    kd = vec3(6., 14., 20.); wrap = vec3(.25, .12, .08); rough = .38; { float ny = vP.y / .078, nx = vP.x / .077; alb = mix(uColor, vec3(.60, .42, .31), .50 * smoothstep(-.50, -.72, ny - .30 * nx * nx)); alb = mix(alb, vec3(.62, .46, .33), smoothstep(.62, .80, ny + .10 * nx * nx)); alb *= .93 + .10 * vn(vec3(vP.x * 150., vP.y * 5., 2.)) + .05 * vn(vP * 40.); ao *= mix(.70, 1., smoothstep(1.02, .86, max(abs(nx), -ny))); }      // root, cut edge and the fine long ridges of an old nail
   #endif
   #ifdef INMOUTH
     ao = .75 * smoothstep(.80, 1.16, vP.z); em = uColor * .035; wrap = vec3(.2, .15, .12); kd = vec3(10., 14., 18.);
